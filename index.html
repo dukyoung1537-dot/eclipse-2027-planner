@@ -1,0 +1,2347 @@
+<!doctype html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="description" content="2027년 8월 2일 개기일식: 스페인·지브롤터·모로코·튀니지·이집트 14곳 검증 데이터로 내 조건에 맞는 관측지를 1분 만에 고르는 무료 도구. Aug 2, 2027 total solar eclipse decision planner for Korea and English readers.">
+<title>2027 개기일식 의사결정 플래너 | 어디서 볼까?</title>
+<link rel="canonical" href="https://dukyoung1537-dot.github.io/eclipse-2027-planner/">
+<meta property="og:url" content="https://dukyoung1537-dot.github.io/eclipse-2027-planner/">
+<meta property="og:title" content="2027 개기일식 의사결정 플래너 | 어디서 볼까?">
+<meta property="og:description" content="2027년 8월 2일 개기일식: 스페인·지브롤터·모로코·튀니지·이집트 14곳 검증 데이터로 내 조건에 맞는 관측지를 1분 만에 고르는 무료 도구. Aug 2, 2027 total solar eclipse decision planner for Korea and English readers.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0b1026">
+<style>
+:root{
+  --indigo:#0b1026; --indigo-2:#0d1430; --indigo-3:#131a3d; --indigo-line:#22305f;
+  --gold:#f59e0b; --gold-2:#fbbf24; --gold-3:#fde68a; --gold-bg:#fff8eb;
+  --sky:#38bdf8; --green:#10b981; --red:#dc2626; --red-2:#ef4444; --red-bg:#fef2f2;
+  --ink:#0f172a; --ink-2:#334155; --ink-3:#5b6b82;
+  --paper:#ffffff; --paper-2:#f4f6fb; --paper-3:#e8edf6; --line:#cbd5e1; --line-2:#e2e8f0;
+  --radius:16px; --maxw:1180px;
+  --shadow:0 8px 24px rgba(15,23,42,.07);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper-2);color:var(--ink);font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:16px;line-height:1.62;word-break:keep-all;overflow-wrap:anywhere}
+h1,h2,h3,h4{line-height:1.25;margin:0 0 .5em;letter-spacing:-.01em}
+section[id]{scroll-margin-top:76px}
+p{margin:0 0 .8em}
+a{color:#0f5ea8}
+button{font:inherit;color:inherit}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+.l.en{display:none}
+html[data-lang="en"] .l.ko{display:none}
+html[data-lang="en"] .l.en{display:inline}
+.skip{position:absolute;left:-9999px;top:0;background:var(--gold);color:#111;padding:8px 12px;z-index:100}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(11,16,38,.95);border-bottom:1px solid var(--indigo-line);color:#e2e8f0}
+.site-header .bar{display:flex;align-items:center;gap:14px;min-height:56px;padding:6px 20px;max-width:var(--maxw);margin:0 auto}
+.brand{font-weight:800;color:var(--gold-3);white-space:nowrap;font-size:15px;letter-spacing:.01em}
+.site-nav{display:flex;gap:4px 14px;flex-wrap:wrap;font-size:13.5px}
+.site-nav a{color:#cbd5e1;text-decoration:none;padding:4px 2px;border-bottom:2px solid transparent}
+.site-nav a:hover,.site-nav a:focus{color:var(--gold-3);border-bottom-color:var(--gold)}
+.lang-btn{margin-left:auto;background:var(--indigo-3);color:var(--gold-3);border:1px solid #3a4a86;border-radius:999px;padding:6px 14px;font-size:13.5px;font-weight:700;cursor:pointer;white-space:nowrap}
+.lang-btn:hover{background:#1b2554}
+@media(max-width:900px){.site-nav{display:none}.brand{font-size:14px}}
+
+/* Hero */
+.hero{background:radial-gradient(1100px 500px at 78% -10%,#2b1d05 0%,rgba(11,16,38,0) 60%),linear-gradient(180deg,#0b1026 0%,#111a3f 100%);color:#e8ecf7;padding:44px 0 40px;position:relative;overflow:hidden}
+.hero .eyebrow{color:var(--gold-2);font-weight:700;font-size:13px;letter-spacing:.12em;margin-bottom:10px}
+.hero h1{font-size:clamp(1.9rem,4.3vw,3.1rem);color:#fff;margin-bottom:12px;font-weight:800}
+.hero h1 .sun{color:var(--gold-2)}
+.hero .lead{font-size:clamp(1rem,1.5vw,1.14rem);color:#c7d2ec;max-width:760px;margin-bottom:22px}
+.countdown{display:grid;grid-template-columns:repeat(4,minmax(70px,1fr));gap:10px;max-width:520px;margin:0 0 10px}
+.cd-box{background:rgba(255,255,255,.06);border:1px solid #30407a;border-radius:14px;padding:10px 6px 8px;text-align:center}
+.cd-num{display:block;font-size:clamp(1.5rem,3.6vw,2.2rem);font-weight:800;color:var(--gold-2);font-variant-numeric:tabular-nums;line-height:1.15}
+.cd-lab{display:block;font-size:12px;color:#9fb0d6;margin-top:2px}
+.cd-caption{font-size:13.5px;color:#9fb0d6;margin-bottom:24px}
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:8px}
+.hstat{background:rgba(255,255,255,.05);border:1px solid #2a3a72;border-radius:14px;padding:14px 14px}
+.hstat b{display:block;font-size:clamp(1.1rem,2vw,1.45rem);color:#fff;line-height:1.25}
+.hstat span{display:block;font-size:12.5px;color:#9fb0d6;margin-top:4px;line-height:1.45}
+.hero-note{font-size:12.5px;color:#8fa1c9;margin-top:14px;max-width:820px}
+@media(max-width:760px){.hero-stats{grid-template-columns:1fr 1fr}}
+
+/* Sections */
+.section{padding:46px 0}
+.section-light{background:#fff;border-top:1px solid var(--line-2);border-bottom:1px solid var(--line-2)}
+.section-dark{background:linear-gradient(180deg,#0b1026 0%,#0d1430 100%);color:#e2e8f0}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.14em;color:#a16207;margin-bottom:6px;text-transform:uppercase}
+.section-dark .eyebrow{color:var(--gold-2)}
+h2{font-size:clamp(1.45rem,2.7vw,2.05rem);font-weight:800}
+h2 .accent{color:var(--gold)}
+.section-dark h2{color:#fff}
+.sub{color:var(--ink-2);max-width:820px;margin-bottom:22px}
+.section-dark .sub{color:#b8c4e2}
+h3{font-size:1.16rem;font-weight:750;margin-top:28px}
+.panel{background:var(--paper);border:1px solid var(--line-2);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px}
+.section-dark .panel{background:#fff;color:var(--ink);border-color:#d9e0ee}
+.muted{color:var(--ink-3);font-size:13.5px}
+.small{font-size:13px}
+.gold{color:#b45309}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.92em;background:#eef2f9;border-radius:5px;padding:1px 5px}
+pre{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;line-height:1.55;background:#0b1026;color:#dbe6ff;border-radius:12px;padding:16px;overflow:auto;border:1px solid #263775}
+
+/* Wizard */
+.presets{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
+.presets .plab{font-size:13px;color:var(--ink-3);font-weight:700}
+.preset{border:1px solid #d3b06a;background:var(--gold-bg);color:#7a4a05;border-radius:999px;padding:6px 12px;font-size:13.5px;font-weight:700;cursor:pointer}
+.preset:hover,.preset:focus{background:#fdecc7}
+.wizard-grid{display:grid;grid-template-columns:minmax(300px,370px) 1fr;gap:20px;align-items:start}
+@media(max-width:920px){.wizard-grid{grid-template-columns:1fr}}
+.q{margin-bottom:18px}
+.q:last-child{margin-bottom:0}
+.q-title{display:block;font-weight:750;font-size:14.5px;margin-bottom:8px}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.seg.three{grid-template-columns:1fr 1fr 1fr}
+@media(max-width:420px){.seg.three{grid-template-columns:1fr}}
+.seg button{border:1.5px solid var(--line-2);background:#fff;border-radius:12px;padding:9px 11px;text-align:left;cursor:pointer;line-height:1.35;font-size:13.8px}
+.seg button .seg-sub{display:block;font-size:11.5px;color:var(--ink-3);margin-top:2px}
+.seg button:hover{border-color:#e5b35a}
+.seg button[aria-pressed="true"]{border-color:var(--gold);background:var(--gold-bg);box-shadow:0 0 0 2px rgba(245,158,11,.22)}
+.seg button[aria-pressed="true"] .seg-sub{color:#7a4a05}
+.range-row{display:flex;align-items:center;gap:10px}
+.range-row input[type="range"]{flex:1;accent-color:var(--gold);height:28px}
+.range-lab{font-size:12px;color:var(--ink-3);white-space:nowrap}
+.heat-out{display:inline-block;min-width:112px;text-align:center;background:#fff7e6;border:1px solid #f1cf8b;color:#7a4a05;border-radius:999px;padding:4px 10px;font-weight:750;font-size:13px;margin-top:6px}
+.switch{display:flex;align-items:center;gap:10px;cursor:pointer;font-size:14px;font-weight:650}
+.switch input{width:20px;height:20px;accent-color:var(--gold)}
+.trap-select{width:100%;font:inherit;font-size:14px;padding:8px 10px;border-radius:10px;border:1.5px solid var(--line);background:#fff}
+.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px}
+.btn{border:1.5px solid var(--gold);background:var(--gold);color:#231400;border-radius:10px;padding:8px 14px;font-weight:750;font-size:14px;cursor:pointer}
+.btn:hover{filter:brightness(1.04)}
+.btn.ghost{background:#fff;color:#7a4a05}
+.btn:active{transform:translateY(1px)}
+.status{font-size:12.5px;color:#15803d;font-weight:650}
+.trap-hint{font-size:13px;color:var(--ink-3);margin-top:10px}
+#trapWarning{margin-top:16px}
+.trap-warning{background:var(--red-bg);border:2px solid var(--red-2);border-radius:var(--radius);padding:18px 20px}
+.trap-warning h3{margin:0 0 6px;color:#991b1b;font-size:1.2rem}
+.trap-warning .tw-metrics{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.tw-chip{background:#fff;border:1px solid #fca5a5;border-radius:999px;padding:4px 11px;font-size:13px;font-weight:700;color:#7f1d1d}
+.trap-warning p{margin:6px 0}
+.trap-warning .tw-next{background:#fff;border:1px dashed #fca5a5;border-radius:10px;padding:10px 12px;font-size:14px;margin-top:10px}
+
+/* Wizard results */
+.wiz-cond{font-size:13.5px;color:var(--ink-2);background:#f1f5fb;border:1px solid var(--line-2);border-radius:999px;padding:6px 14px;display:inline-block;margin-bottom:14px}
+.wiz-cond .dot{color:#94a3b8}
+.rank-card{border:1px solid var(--line-2);border-radius:14px;padding:16px;margin-bottom:12px;background:#fff;position:relative}
+.rank-card.rank1{border-color:#e2a33a;box-shadow:0 0 0 2px rgba(245,158,11,.16)}
+.rk-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.rk-num{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;font-weight:800;font-size:15px;background:#e8edf6;color:var(--ink-2)}
+.rank1 .rk-num{background:var(--gold);color:#231400}
+.rk-name{font-size:1.13rem;font-weight:800}
+.rk-score{margin-left:auto;font-size:1.35rem;font-weight:800;color:#b45309;white-space:nowrap}
+.rk-score small{font-size:12px;color:var(--ink-3);font-weight:600}
+.cc{display:inline-block;font-size:11.5px;font-weight:750;border-radius:999px;padding:1px 8px;background:#eef2fb;border:1px solid #d5def2;color:var(--ink-2);white-space:nowrap}
+.cc::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--c,#f59e0b);margin-right:5px;vertical-align:1px}
+.rk-meta{font-size:13.5px;color:var(--ink-2);margin:2px 0 8px}
+.rk-meta b{color:var(--ink)}
+.rk-bar{display:flex;height:12px;border-radius:6px;overflow:hidden;background:#eef2f9;margin:8px 0 6px}
+.rk-bar .seg{display:block;height:100%}
+.seg-T{background:#f59e0b}.seg-C{background:#38bdf8}.seg-K{background:#10b981}.seg-A{background:#8b5cf6}.seg-F{background:#ec4899}.seg-V{background:#14b8a6}
+.rk-parts{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:12px;color:var(--ink-2);margin:4px 0 6px}
+.rk-parts i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:4px;font-style:normal}
+.rk-why{font-size:13px;color:var(--ink-2);margin:2px 0 4px}
+.rk-note{font-size:12.5px;color:var(--ink-3);margin:4px 0 0}
+.rk-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tag{font-size:11.5px;font-weight:700;border-radius:6px;padding:2px 8px;background:#eef7ee;color:#166534;border:1px solid #bbf7d0}
+.tag.warn{background:#fff7ed;color:#9a3412;border-color:#fed7aa}
+details.formula{margin-top:14px;border:1px solid var(--line-2);border-radius:12px;background:#f8fafd;padding:10px 14px}
+details.formula summary{cursor:pointer;font-weight:750;font-size:14px;color:#1e3a8a}
+.fx{margin:8px 0 6px;padding-left:20px;font-size:13px;color:var(--ink-2)}
+.fx li{margin-bottom:3px}
+.fx b{color:var(--ink)}
+.wline{font-size:12.5px;background:#eef2fb;border-radius:8px;padding:6px 10px;margin:6px 0}
+.fine{font-size:12px;color:var(--ink-3);margin:4px 0 0}
+
+/* Matrix */
+.table-scroll{overflow-x:auto;border:1px solid var(--line-2);border-radius:14px;background:#fff;box-shadow:var(--shadow)}
+table.compare{border-collapse:collapse;width:100%;min-width:920px;font-size:13.8px}
+table.compare th,table.compare td{padding:10px 12px;border-bottom:1px solid var(--line-2);text-align:left;vertical-align:top}
+table.compare thead th{background:#f1f5fb;position:sticky;top:0;z-index:1;font-size:12.5px;color:var(--ink-2);white-space:nowrap}
+table.compare tbody tr:last-child td{border-bottom:0}
+.sortbtn{background:none;border:0;padding:0;cursor:pointer;font-weight:750;font-size:12.5px;color:var(--ink-2);display:inline-flex;gap:4px;align-items:center}
+.sortbtn:hover{color:#b45309}
+.sortbtn .arrow{font-size:10px;color:#b45309}
+th[aria-sort="descending"] .arrow,th[aria-sort="ascending"] .arrow{color:#b45309}
+td .place{font-weight:750}
+td .sub2{display:block;font-size:11.5px;color:var(--ink-3);line-height:1.4;margin-top:2px}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+td .big{font-size:14.5px;font-weight:800}
+.trap-badge{display:inline-block;margin-left:4px;font-size:11px;font-weight:800;background:#fee2e2;color:#991b1b;border:1px solid #fca5a5;border-radius:999px;padding:1px 8px;white-space:nowrap}
+tr.trap-row{background:#fff6f6}
+tr.trap-row td:first-child{box-shadow:inset 4px 0 0 var(--red-2)}
+.legend-line{font-size:12.5px;color:var(--ink-3);margin-top:10px}
+
+/* Bars */
+.bars-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+@media(max-width:900px){.bars-grid{grid-template-columns:1fr}}
+.bar-panel{background:#fff;border:1px solid var(--line-2);border-radius:14px;padding:16px;box-shadow:var(--shadow)}
+.bar-panel h3{margin:0 0 4px;font-size:14.5px}
+.bar-panel .bp-sub{font-size:11.5px;color:var(--ink-3);margin-bottom:10px}
+.bar-row{display:grid;grid-template-columns:112px 1fr 62px;gap:8px;align-items:center;padding:3px 0;font-size:12.8px}
+.bar-name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar-track{background:#eef2f9;border-radius:5px;height:12px;overflow:hidden}
+.bar-fill{display:block;height:100%;border-radius:5px}
+.bar-val{text-align:right;font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
+
+/* Path section */
+.svg-scroll{overflow-x:auto;border-radius:18px;border:1px solid var(--indigo-line);background:#0b1026}
+#pathSvg{display:block;width:100%;min-width:680px;height:auto}
+#pathSvg .ax{font-size:8px;fill:#7c8bb5}
+#pathSvg .lbl{font-size:9.5px;fill:#e2e8f0;paint-order:stroke;stroke:#0d1430;stroke-width:2.5px;stroke-linejoin:round}
+#pathSvg .lgt{font-size:10px;fill:#fde68a;font-weight:700}
+#pathSvg .nt{font-size:7.6px;fill:#94a3b8}
+#pathSvg .panelTitle{font-size:9.5px;fill:#fde68a;font-weight:700}
+#pathSvg .pt{font-size:8.8px;font-weight:700}
+#pathSvg .pt.gold{fill:#fbbf24}
+#pathSvg .pt.sky{fill:#38bdf8}
+#pathSvg .mk{cursor:pointer}
+#pathSvg .mk circle{fill:#fbbf24;stroke:#0b1026;stroke-width:1.6}
+#pathSvg .mk.trap path{fill:#ef4444;stroke:#0b1026;stroke-width:1.2}
+#pathSvg .mk:hover circle,#pathSvg .mk:focus circle,#pathSvg .mk.sel circle{stroke:#ffffff;stroke-width:2.6}
+#pathSvg .mk:hover path,#pathSvg .mk:focus path,#pathSvg .mk.sel path{stroke:#ffffff;stroke-width:2.2}
+#pathSvg .mk:focus{outline:none}
+#pathSvg .mk text{font-size:9.5px;fill:#e2e8f0;paint-order:stroke;stroke:#0d1430;stroke-width:2.5px;stroke-linejoin:round}
+#pathSvg .mk.trap text{fill:#fecaca}
+.pill-legend{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 14px}
+.pl{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:#c7d2ec;background:rgba(255,255,255,.06);border:1px solid #2a3a72;border-radius:999px;padding:4px 11px}
+.pl i{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--gold-2)}
+.pl.band i{width:20px;height:10px;border-radius:3px;background:rgba(245,158,11,.35)}
+.pl.trap i{background:var(--red-2);border-radius:2px;transform:rotate(45deg);width:9px;height:9px}
+.pl.line i{width:20px;height:0;border-top:2px dashed var(--gold-3);background:none;border-radius:0}
+.path-detail{margin-top:16px}
+.pd-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.pd-head h3{margin:0;font-size:1.25rem}
+.badge{display:inline-block;border-radius:999px;padding:3px 11px;font-size:12.5px;font-weight:800;white-space:nowrap}
+.badge.gold{background:#fef3c7;color:#7a4a05;border:1px solid #f0c36d}
+.badge.red{background:#fee2e2;color:#991b1b;border:1px solid #fca5a5}
+.pd-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:10px 0}
+@media(max-width:720px){.pd-grid{grid-template-columns:1fr 1fr}}
+.pd-item{background:#f8fafd;border:1px solid var(--line-2);border-radius:10px;padding:8px 10px}
+.pd-item .k{display:block;font-size:11.5px;color:var(--ink-3);font-weight:700}
+.pd-item .v{display:block;font-size:14px;font-weight:700;margin-top:1px}
+.pd-item .v small{font-weight:500;color:var(--ink-3);font-size:12px}
+.pd-note{font-size:13.5px;color:var(--ink-2);margin:8px 0 0}
+.pd-trap{background:var(--red-bg);border:1px solid #fca5a5;border-radius:10px;padding:10px 12px;font-size:13.5px;color:#7f1d1d;margin-top:8px}
+.region-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:16px}
+@media(max-width:900px){.region-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.region-grid{grid-template-columns:1fr}}
+.region-card{background:rgba(255,255,255,.06);border:1px solid #2a3a72;border-radius:14px;padding:14px}
+.region-card h4{margin:0 0 4px;color:var(--gold-2);font-size:14.5px}
+.region-card .rt{font-size:13.5px;font-weight:750;color:#fff;margin-bottom:4px}
+.region-card p{font-size:12.5px;color:#b8c4e2;margin:0}
+.libya-callout{margin-top:12px;background:#3b1111;border:1px solid #b91c1c;border-radius:12px;padding:12px 14px;font-size:13.5px;color:#fecaca}
+.libya-callout b{color:#fff}
+
+/* Cards grid (weather / safety) */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:900px){.cards{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.cards{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid var(--line-2);border-radius:14px;padding:16px;box-shadow:var(--shadow)}
+.card h3{margin:0 0 6px;font-size:15.5px}
+.card p{font-size:13.5px;color:var(--ink-2);margin:0}
+.card .num{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:8px;background:var(--indigo);color:var(--gold-2);font-weight:800;font-size:13px;margin-bottom:8px}
+.mini-table{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:10px;background:#fff;border-radius:12px;overflow:hidden}
+.mini-table th,.mini-table td{padding:8px 10px;border-bottom:1px solid var(--line-2);text-align:left}
+.mini-table th{background:#f1f5fb;font-size:12.5px;color:var(--ink-2)}
+.mini-table .no{color:#b91c1c;font-weight:800}
+.table-wrap{overflow-x:auto;border:1px solid var(--line-2);border-radius:12px;box-shadow:var(--shadow)}
+
+/* Safety */
+.rule-hero{background:linear-gradient(135deg,#0b1026,#1a2450);color:#fff;border-radius:16px;padding:20px 22px;margin-bottom:16px;border-left:6px solid var(--gold)}
+.rule-hero p{margin:0;font-size:clamp(1rem,1.6vw,1.16rem);font-weight:700;line-height:1.55}
+.rule-hero small{display:block;margin-top:6px;color:#b8c4e2;font-weight:500;font-size:13px}
+.safety-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:820px){.safety-list{grid-template-columns:1fr}}
+.safety-list li{background:#fff;border:1px solid var(--line-2);border-radius:12px;padding:13px 14px;font-size:13.8px;color:var(--ink-2);display:flex;gap:10px}
+.safety-list .num{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:25px;height:25px;border-radius:50%;background:var(--gold);color:#231400;font-weight:800;font-size:12.5px}
+.src-note{font-size:12px;color:var(--ink-3);margin-top:10px}
+
+/* Checklist */
+.chk-head{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:12px}
+.chk-progress{font-size:13.5px;font-weight:750;color:#166534;background:#ecfdf5;border:1px solid #a7f3d0;border-radius:999px;padding:4px 12px}
+.chk-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:860px){.chk-list{grid-template-columns:1fr}}
+.chk-item{display:flex;gap:10px;background:#fff;border:1px solid var(--line-2);border-radius:12px;padding:13px 14px;box-shadow:var(--shadow)}
+.chk-item input{flex:0 0 auto;width:20px;height:20px;accent-color:var(--gold);margin-top:2px}
+.chk-item label{cursor:pointer;font-size:13.8px;color:var(--ink-2)}
+.chk-item label b{color:var(--ink);display:block;font-size:14.2px;margin-bottom:2px}
+.chk-item input:checked + label{color:var(--ink-3)}
+.chk-item input:checked + label b{text-decoration:line-through;color:var(--ink-3)}
+
+/* Sydney banner */
+.next-eclipse{background:radial-gradient(700px 300px at 90% 0%,#3a2a06 0%,rgba(11,16,38,0) 70%),linear-gradient(135deg,#0b1026,#151f4a);color:#e2e8f0;border-radius:20px;padding:26px;border:1px solid #334581;margin-top:8px}
+.next-eclipse h2{color:#fff}
+.next-eclipse .ne-facts{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:14px 0}
+@media(max-width:820px){.next-eclipse .ne-facts{grid-template-columns:1fr 1fr}}
+.ne-fact{background:rgba(255,255,255,.06);border:1px solid #30407a;border-radius:12px;padding:10px 12px}
+.ne-fact b{display:block;color:var(--gold-2);font-size:1.05rem}
+.ne-fact span{font-size:12px;color:#aebbe0}
+.next-eclipse pre{margin-top:12px}
+
+/* Sources */
+.src-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 22px}
+@media(max-width:820px){.src-grid{grid-template-columns:1fr}}
+.src-item{font-size:13px;color:var(--ink-2);border-bottom:1px dashed var(--line-2);padding:7px 0}
+.src-item a{font-weight:700;word-break:break-all}
+.src-group{margin-top:18px;font-size:14.5px;font-weight:800}
+.disclaimer{background:#fff7ed;border:1px solid #fdba74;border-radius:12px;padding:14px 16px;font-size:13px;color:#7c2d12;margin-top:16px}
+.site-footer{background:#0b1026;color:#8fa1c9;padding:22px 0;font-size:12.5px}
+.site-footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+
+/* subtle print */
+@media print{.site-header,.site-nav,.lang-btn,.actions,.preset{display:none}.section{padding:18px 0}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main"><span class="l ko">본문으로 바로 가기</span><span class="l en">Skip to content</span></a>
+
+<header class="site-header">
+  <div class="bar">
+    <div class="brand">🌑 2027 Eclipse Planner</div>
+    <nav class="site-nav" aria-label="주요 섹션">
+      <a href="#wizard"><span class="l ko">마법사</span><span class="l en">Wizard</span></a>
+      <a href="#matrix"><span class="l ko">비교표</span><span class="l en">Compare</span></a>
+      <a href="#path"><span class="l ko">경로</span><span class="l en">Path</span></a>
+      <a href="#weather"><span class="l ko">날씨</span><span class="l en">Weather</span></a>
+      <a href="#safety"><span class="l ko">안전</span><span class="l en">Safety</span></a>
+      <a href="#checklist"><span class="l ko">체크리스트</span><span class="l en">Checklist</span></a>
+      <a href="#sydney"><span class="l ko">2028 시드니</span><span class="l en">2028 Sydney</span></a>
+      <a href="#sources"><span class="l ko">출처</span><span class="l en">Sources</span></a>
+    </nav>
+    <button id="langToggle" class="lang-btn" type="button" aria-label="Switch language">English</button>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <p class="eyebrow">2027-08-02 <span class="l ko">월요일</span><span class="l en">Monday</span> · TOTAL SOLAR ECLIPSE</p>
+    <h1><span class="l ko">2027 개기일식, <span class="sun">어디로 갈까?</span></span><span class="l en">Where should you watch the <span class="sun">2027 total solar eclipse?</span></span></h1>
+    <p class="lead"><span class="l ko">스페인·지브롤터·모로코·튀니지·이집트 14곳의 검증 데이터를 비교해 내 조건에 맞는 관측지를 1분 만에 결정하세요. 지어낸 숫자 없이, 모든 값은 공개 출처로 확인했습니다.</span><span class="l en">Compare 14 verified viewing spots across Spain, Gibraltar, Morocco, Tunisia and Egypt, and choose the one that fits you in one minute. No invented numbers: every figure is checked against public sources.</span></p>
+
+    <div id="countdown" aria-label="Countdown">
+      <div class="cd-box"><span class="cd-num" id="cdD">-</span><span class="cd-lab"><span class="l ko">일</span><span class="l en">days</span></span></div>
+      <div class="cd-box"><span class="cd-num" id="cdH">-</span><span class="cd-lab"><span class="l ko">시간</span><span class="l en">hours</span></span></div>
+      <div class="cd-box"><span class="cd-num" id="cdM">-</span><span class="cd-lab"><span class="l ko">분</span><span class="l en">min</span></span></div>
+      <div class="cd-box"><span class="cd-num" id="cdS">-</span><span class="cd-lab"><span class="l ko">초</span><span class="l en">sec</span></span></div>
+    </div>
+    <p class="cd-caption" id="cdCaption"><span class="l ko">2027-08-02 최대식(UTC 10:07, 이집트 룩소르 인근)까지</span><span class="l en">Until greatest eclipse on 2 Aug 2027 (10:07 UTC, near Luxor, Egypt)</span></p>
+
+    <div class="hero-stats">
+      <div class="hstat"><b>6<span class="l ko">분</span><span class="l en">m</span> 23<span class="l ko">초</span><span class="l en">s</span></b><span><span class="l ko">최장 개기시간 (소하그 인근 중심선, NASA)</span><span class="l en">Longest totality (centre line near Sohag, NASA)</span></span></div>
+      <div class="hstat"><b>258 km</b><span><span class="l ko">개기 경로 폭 (최대)</span><span class="l en">Path width at maximum</span></span></div>
+      <div class="hstat"><b>14 + 3</b><span><span class="l ko">검증한 개기식 도시 14곳 · 부분일식 함정 3곳</span><span class="l en">14 verified totality spots · 3 partial-eclipse traps</span></span></div>
+      <div class="hstat"><b>0</b><span><span class="l ko">외부 요청 · 추적 · 로그인</span><span class="l en">external requests · tracking · login</span></span></div>
+    </div>
+    <p class="hero-note"><span class="l ko">구름 수치는 과거 기후 평균이지 예보가 아닙니다. 개기식 당일의 실제 일기예보는 약 14일 전부터 확인할 수 있습니다(2027-01-02 검증).</span><span class="l en">Cloud figures are historical climate averages, not a forecast. Real eclipse-day weather forecasts appear about 14 days ahead (verified 2027-01-02).</span></p>
+  </div>
+</section>
+
+<!-- ================= WIZARD ================= -->
+<section class="section" id="wizard">
+  <div class="wrap">
+    <p class="eyebrow">1-MINUTE WIZARD</p>
+    <h2><span class="l ko">1분 의사결정 마법사</span><span class="l en">1-minute decision wizard</span></h2>
+    <p class="sub"><span class="l ko">4가지만 고르면 검증된 14곳 중 상위 3곳을 점수와 함께 보여드립니다. 점수 공식과 가중치는 아래에 모두 공개합니다.</span><span class="l en">Pick four things and we rank the 14 verified totality spots, with the full scoring formula and weights shown below.</span></p>
+
+    <div class="presets" id="presets">
+      <span class="plab"><span class="l ko">빠른 프리셋:</span><span class="l en">Quick presets:</span></span>
+      <button type="button" class="preset" data-preset="familyCool"><span class="l ko">더위에 약한 가족</span><span class="l en">Heat-sensitive family</span></button>
+      <button type="button" class="preset" data-preset="maxTotality"><span class="l ko">최장 개기식 헌터</span><span class="l en">Max totality hunter</span></button>
+      <button type="button" class="preset" data-preset="clearSky"><span class="l ko">맑은 하늘 우선</span><span class="l en">Clearest sky</span></button>
+      <button type="button" class="preset" data-preset="valueTrip"><span class="l ko">유럽 여행 겸 가성비</span><span class="l en">Europe trip on a budget</span></button>
+    </div>
+
+    <div class="wizard-grid">
+      <div class="panel" id="wizardControls">
+        <div class="q">
+          <span class="q-title"><span class="l ko">1. 가장 중요한 것</span><span class="l en">1. What matters most</span></span>
+          <div class="seg" role="group" aria-label="Priority">
+            <button type="button" class="prio-btn" data-prio="longest"><span class="l ko">가장 긴 개기일식</span><span class="l en">Longest totality</span><span class="seg-sub"><span class="l ko">개기시간이 길수록 좋아요</span><span class="l en">Longer darkness wins</span></span></button>
+            <button type="button" class="prio-btn" data-prio="clear"><span class="l ko">맑은 하늘 확률</span><span class="l en">Clearest sky</span><span class="seg-sub"><span class="l ko">구름 적은 하늘이 최우선</span><span class="l en">Cloud-free sky first</span></span></button>
+            <button type="button" class="prio-btn" data-prio="cool"><span class="l ko">덜 더운 날씨</span><span class="l en">Cooler weather</span><span class="seg-sub"><span class="l ko">덥지 않고 쾌적한 곳</span><span class="l en">Comfortable temperatures</span></span></button>
+            <button type="button" class="prio-btn" data-prio="access"><span class="l ko">접근성·유럽여행</span><span class="l en">Access · Europe trip</span><span class="seg-sub"><span class="l ko">가기 쉽고 여행과 묶기 좋은 곳</span><span class="l en">Easy to reach, easy to combine</span></span></button>
+          </div>
+        </div>
+        <div class="q">
+          <label class="q-title" for="heatRange"><span class="l ko">2. 더위 허용도</span><span class="l en">2. Heat tolerance</span></label>
+          <div class="range-row">
+            <span class="range-lab"><span class="l ko">1 더위에 약함</span><span class="l en">1 heat-sensitive</span></span>
+            <input type="range" id="heatRange" min="1" max="5" step="1" value="3">
+            <span class="range-lab"><span class="l ko">5 더위 OK</span><span class="l en">5 fine with heat</span></span>
+          </div>
+          <span class="heat-out" id="heatOut">3</span>
+        </div>
+        <div class="q">
+          <span class="q-title"><span class="l ko">3. 예산·혼잡도 성향</span><span class="l en">3. Budget &amp; crowds</span></span>
+          <div class="seg three" role="group" aria-label="Budget and crowd preference">
+            <button type="button" class="budget-btn" data-budget="low"><span class="l ko">한적·가성비</span><span class="l en">Value &amp; quiet</span><span class="seg-sub"><span class="l ko">붐비는 비싼 곳은 피해요</span><span class="l en">Avoid pricey crowds</span></span></button>
+            <button type="button" class="budget-btn" data-budget="any"><span class="l ko">균형</span><span class="l en">Balanced</span><span class="seg-sub"><span class="l ko">상황 봐서</span><span class="l en">Depends</span></span></button>
+            <button type="button" class="budget-btn" data-budget="comfort"><span class="l ko">시설·리조트</span><span class="l en">Comfort &amp; resorts</span><span class="seg-sub"><span class="l ko">편의시설이 중요해요</span><span class="l en">Facilities matter</span></span></button>
+          </div>
+        </div>
+        <div class="q">
+          <label class="switch" for="familyCheck"><input type="checkbox" id="familyCheck"><span><span class="l ko">4. 아이·가족과 함께 (접근성·편의·더위 가중)</span><span class="l en">4. Traveling with kids or family (more weight on access, comfort, heat)</span></span></label>
+        </div>
+        <div class="q">
+          <label class="q-title" for="trapSelect"><span class="l ko">함정 도시 확인 (선택)</span><span class="l en">Check a trap city (optional)</span></label>
+          <select id="trapSelect" class="trap-select">
+            <option value="" data-ko="선택 안 함" data-en="None">선택 안 함</option>
+            <option value="seville" data-ko="세비야 (스페인) · 98.4% 부분일식" data-en="Seville (Spain) · 98.4% partial">세비야 (스페인) · 98.4% 부분일식</option>
+            <option value="giza" data-ko="기자 피라미드 (이집트) · 95.2% 부분일식" data-en="Giza Pyramids (Egypt) · 95.2% partial">기자 피라미드 (이집트) · 95.2% 부분일식</option>
+            <option value="aswan" data-ko="아스완 (이집트) · 99.8% 부분일식" data-en="Aswan (Egypt) · 99.8% partial">아스완 (이집트) · 99.8% 부분일식</option>
+          </select>
+          <p class="trap-hint"><span class="l ko">왜 '함정'인지 궁금하면 골라 보세요. 세비야 98.4%, 기자 피라미드 95.2%, 아스완 99.8%는 모두 <b>부분일식</b>입니다.</span><span class="l en">Pick one to see why it is a trap: Seville 98.4%, Giza 95.2% and Aswan 99.8% are all <b>partial</b> eclipses.</span></p>
+        </div>
+        <div class="actions">
+          <button type="button" class="btn" id="shareBtn">🔗 <span class="l ko">링크 복사</span><span class="l en">Copy link</span></button>
+          <button type="button" class="btn ghost" id="resetBtn">↺ <span class="l ko">초기화</span><span class="l en">Reset</span></button>
+          <span class="status" id="shareStatus" role="status" aria-live="polite"></span>
+        </div>
+      </div>
+
+      <div class="panel" id="wizardResults" aria-live="polite">
+        <div id="wizardOut"></div>
+      </div>
+    </div>
+    <div id="trapWarning" hidden></div>
+  </div>
+</section>
+
+<!-- ================= MATRIX ================= -->
+<section class="section section-light" id="matrix">
+  <div class="wrap">
+    <p class="eyebrow">SIDE-BY-SIDE</p>
+    <h2><span class="l ko">관측지 비교표</span><span class="l en">Side-by-side comparison</span></h2>
+    <p class="sub"><span class="l ko">열 제목을 눌러 정렬하세요. 맨 아래 3곳은 개기식이 아닌 '부분일식 함정'입니다. 개기시간은 도시 중심 기준이며 출처에 따라 ±수 초 차이가 납니다.</span><span class="l en">Click a column heading to sort. The last three rows are partial-eclipse traps, not totality. Totality times are for the town centre and vary by a few seconds between sources.</span></p>
+    <div class="table-scroll">
+      <table class="compare" id="compareTable">
+        <caption class="l ko" style="position:absolute;left:-9999px">2027-08-02 개기일식 관측지 비교표</caption>
+        <caption class="l en" style="position:absolute;left:-9999px">Aug 2, 2027 total solar eclipse viewing spots comparison</caption>
+        <thead id="tableHead"></thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </div>
+    <p class="legend-line"><span class="l ko">구름: NASA POWER 8월 평균 구름량(2001-2025) · 기온: 8월 평균 일최고기온(°C) · 시각: 현지 표준시(개기 시작, 함정 도시는 최대식) · 태양 고도: 최대식 때의 고도.</span><span class="l en">Cloud: NASA POWER mean August cloud amount (2001-2025) · Temp: mean August daily high (°C) · Time: local zone (totality start; maximum for trap cities) · Sun altitude at maximum.</span></p>
+
+    <h3><span class="l ko">개기시간 · 맑음 · 기온 한눈에</span><span class="l en">Totality vs clear sky vs heat at a glance</span></h3>
+    <p class="sub small"><span class="l ko">세 패널은 축 범위가 서로 다릅니다(각 제목에 표기). 검증된 개기식 14곳만 표시합니다.</span><span class="l en">The three panels use different axis ranges (stated in each title). Only the 14 verified totality spots are shown.</span></p>
+    <div class="bars-grid" id="barChart"></div>
+  </div>
+</section>
+
+<!-- ================= PATH ================= -->
+<section class="section section-dark" id="path">
+  <div class="wrap">
+    <p class="eyebrow">PATH OVERVIEW</p>
+    <h2><span class="l ko">그림으로 보는 개기식 경로</span><span class="l en">Eclipse path at a glance</span></h2>
+    <p class="sub"><span class="l ko">모로코 → 스페인·지브롤터 → 알제리 → 튀니지 → 리비아 → 이집트. 도시 표식을 누르면 상세 정보가 아래에 표시됩니다. 개략도(등각 근사)이며 실제 경계는 달 가장자리 지형으로 수 km 달라질 수 있습니다. <b>아래 차트:</b> 경도별 개기시간(초) · 태양 고도(°) · 8월 평균 구름량(%).</span><span class="l en">Morocco → Spain/Gibraltar → Algeria → Tunisia → Libya → Egypt. Click a city marker to see its details below. This is a schematic near-conformal map; the real edge shifts a few km with the lunar limb. <b>Charts below:</b> totality (sec), Sun altitude (°) and August mean cloud (%).</span></p>
+    <div class="pill-legend">
+      <span class="pl band"><i></i><span class="l ko">개기 경로 (폭 약 258 km)</span><span class="l en">Totality path (about 258 km wide)</span></span>
+      <span class="pl line"><i></i><span class="l ko">중심선</span><span class="l en">Centre line</span></span>
+      <span class="pl"><i></i><span class="l ko">검증 개기 도시</span><span class="l en">Verified totality spot</span></span>
+      <span class="pl trap"><i></i><span class="l ko">부분일식 함정 도시</span><span class="l en">Partial-eclipse trap</span></span>
+    </div>
+    <div class="svg-scroll">
+      <svg id="pathSvg" viewBox="0 0 760 600" role="img" aria-labelledby="pathSvgTitle pathSvgDesc"></svg>
+    </div>
+
+    <div class="region-grid">
+      <div class="region-card">
+        <h4><span class="l ko">모로코</span><span class="l en">Morocco</span></h4>
+        <div class="rt">08:44 - 08:53 GMT (UTC+0)</div>
+        <p><span class="l ko">탕허르 4분 51초 · 셰프샤우엔 4분 13초 · 태양 고도 38~39°. 2026-09-20부터 연중 GMT: 스페인보다 2시간 느린 시계.</span><span class="l en">Tangier 4m 51s · Chefchaouen 4m 13s · Sun 38-39°. GMT all year since 20 Sep 2026: the clock is two hours behind Spain.</span></p>
+      </div>
+      <div class="region-card">
+        <h4><span class="l ko">스페인 · 지브롤터</span><span class="l en">Spain · Gibraltar</span></h4>
+        <div class="rt">10:44 - 10:53 CEST (UTC+2)</div>
+        <p><span class="l ko">세우타 4분 48초 · 타리파 4분 39초 · 지브롤터 4분 27초 · 카디스 2분 54초 · 태양 고도 37~39°, 오전이라 해가 동쪽 하늘에 있습니다.</span><span class="l en">Ceuta 4m 48s · Tarifa 4m 39s · Gibraltar 4m 27s · Cádiz 2m 54s · Sun 37-39°, in the eastern morning sky.</span></p>
+      </div>
+      <div class="region-card">
+        <h4><span class="l ko">튀니지</span><span class="l en">Tunisia</span></h4>
+        <div class="rt">10:04 - 10:15 CET (UTC+1)</div>
+        <p><span class="l ko">스팍스 5분 39초 · 제르바 4분 41초 · 태양 고도 56~57°. 스페인보다 1시간 빠른 시계.</span><span class="l en">Sfax 5m 39s · Djerba 4m 41s · Sun 56-57°. One hour ahead of Spain's clock.</span></p>
+      </div>
+      <div class="region-card">
+        <h4><span class="l ko">이집트</span><span class="l en">Egypt</span></h4>
+        <div class="rt">12:39 - 13:22 EEST (UTC+3)</div>
+        <p><span class="l ko">소하그 6분 22초 · 룩소르 6분 21초 · 시와 5분 31초 · 태양 고도 76~82°. 여름 시간제 시행, 정오의 더위.</span><span class="l en">Sohag 6m 22s · Luxor 6m 21s · Siwa 5m 31s · Sun 76-82°. Summer time in force, midday heat.</span></p>
+      </div>
+    </div>
+    <div class="libya-callout"><span class="l ko"><b>리비아(벵가지 6분 09초)는 계획에서 제외했습니다.</b> 외교부 4단계 여행금지 국가(2027-07-31까지 연장)입니다. 수단·예멘·소말리아도 같습니다. 여행경보는 출발 전 0404.go.kr에서 최신 단계를 확인하세요.</span><span class="l en"><b>Libya (Benghazi 6m 09s) is excluded.</b> Korea's foreign ministry keeps a level 4 travel ban on Libya (extended to 31 Jul 2027), as on Sudan, Yemen and Somalia. Check 0404.go.kr before booking.</span></div>
+
+    <div id="pathDetail" class="panel path-detail" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- ================= WEATHER ================= -->
+<section class="section" id="weather">
+  <div class="wrap">
+    <p class="eyebrow">HONEST LIMITS</p>
+    <h2><span class="l ko">구름과 날씨: 확률이지 보장이 아닙니다</span><span class="l en">Cloud and weather: odds, not a guarantee</span></h2>
+    <p class="sub"><span class="l ko">개기식은 하늘 한 조각에 좌우됩니다. 이 도구의 구름 수치는 과거 기후 평균이며, 실제 날씨 예보가 아닙니다.</span><span class="l en">An eclipse turns on one patch of sky. The cloud numbers here are historical climate averages, not a weather forecast.</span></p>
+    <div class="cards">
+      <div class="card"><span class="num">1</span><h3><span class="l ko">기후 평균 ≠ 예보</span><span class="l en">Climate average ≠ forecast</span></h3><p><span class="l ko">표의 구름 수치는 2001-2025년 8월 장기 평균입니다. 개기식 당일 실제 날씨는 약 14일 전부터 예보가 나옵니다(timeanddate 기준). 당일 아침에 예보를 다시 확인하고 1~2시간 이동할 플랜 B를 정하세요.</span><span class="l en">Our cloud figures are long-term August means for 2001-2025. Eclipse-day weather forecasts appear about 14 days ahead (timeanddate). Re-check on the morning and have a plan B one to two hours away.</span></p></div>
+      <div class="card"><span class="num">2</span><h3><span class="l ko">자료마다 숫자가 다릅니다</span><span class="l en">Datasets disagree</span></h3><p><span class="l ko">스팍스 8월 구름량: NASA POWER 20% · ERA5(8월 초) 7% · timeanddate 2%. 탕허르: 22% · 19% · 42%. 이 표는 NASA POWER 한 계열로 통일했습니다. 절대 수치보다 경향만 참고하세요.</span><span class="l en">Sfax August cloud: NASA POWER 20%, ERA5 (early Aug) 7%, timeanddate 2%. Tangier: 22%, 19%, 42%. We standardised on one series, NASA POWER; read the trend, not the exact number.</span></p></div>
+      <div class="card"><span class="num">3</span><h3><span class="l ko">미기후와 먼지</span><span class="l en">Microclimates and dust</span></h3><p><span class="l ko">스페인 남부 해안은 해무와 산 지형으로 몇 km 만에 하늘이 달라집니다(카디스 26% vs 타리파 19%). 이집트 사막은 구름보다 먼지(모래바람)가 변수입니다.</span><span class="l en">On the southern Spanish coast, sea fog and hills change the sky within a few km (Cádiz 26% vs Tarifa 19%). In the Egyptian desert, blowing dust matters more than cloud.</span></p></div>
+      <div class="card"><span class="num">4</span><h3><span class="l ko">바람: 타리파와 해협</span><span class="l en">Wind: Tarifa and the Strait</span></h3><p><span class="l ko">타리파는 유럽에서 가장 바람이 센 곳 중 하나입니다. 레반테 강풍 때 삼각대·모자·우산이 위험하고, 세우타·탕허르 페리도 결항될 수 있습니다. 삼각대를 낮게 세우고 모자를 고정하세요.</span><span class="l en">Tarifa is one of Europe's windiest towns. Levante gales threaten tripods, hats and umbrellas, and can cancel ferries to Ceuta or Tangier. Keep tripods low and secure hats.</span></p></div>
+      <div class="card"><span class="num">5</span><h3><span class="l ko">더위: 이집트는 정오</span><span class="l en">Heat: Egypt is at midday</span></h3><p><span class="l ko">이집트는 개기식 때 태양 고도가 76~82°로 거의 머리 위입니다. 소하그 8월 평균 최고 37.8°C, 룩소르 41.2°C. 스페인은 오전 10시 45분, 고도 37~39°로 훨씬 수월합니다.</span><span class="l en">In Egypt the Sun stands 76-82° up, almost overhead. August mean highs: Sohag 37.8°C, Luxor 41.2°C. Spain gets totality at 10:45 with the Sun at 37-39°, far gentler.</span></p></div>
+      <div class="card"><span class="num">6</span><h3><span class="l ko">경로 안도 구름 한 조각</span><span class="l en">Even inside the path, one cloud</span></h3><p><span class="l ko">구름이 개기 순간을 가리면 끝입니다. 차로 1~2시간 이동할 수 있는 두 번째 관측지, 연료·물·현금을 미리 준비하고, 개기식 직후 정체를 피해 2~3시간 쉬었다 출발하세요.</span><span class="l en">A single cloud at the wrong moment ends it. Pre-plan a second spot one to two hours away, keep fuel, water and cash, and wait two to three hours after totality to skip the exit jam.</span></p></div>
+    </div>
+
+    <h3><span class="l ko">99%는 개기식이 아닙니다</span><span class="l en">99% is not totality</span></h3>
+    <p class="sub"><span class="l ko">코로나·별·완전한 어둠은 태양이 100% 가려질 때만 나타납니다. NASA 안과 자료에 따르면 99%가 가려진 부분식에서도 남은 초승달 태양은 망막 화상을 일으킬 만큼 밝습니다.</span><span class="l en">The corona, stars and true darkness appear only when the Sun is 100% covered. NASA eye-safety guidance notes that even at 99% obscured, the remaining crescent Sun is still bright enough to cause a retinal burn.</span></p>
+    <div class="table-wrap">
+      <table class="mini-table">
+        <thead><tr><th><span class="l ko">도시</span><span class="l en">City</span></th><th><span class="l ko">태양 가려짐</span><span class="l en">Sun covered</span></th><th><span class="l ko">개기</span><span class="l en">Totality</span></th><th><span class="l ko">현실</span><span class="l en">Reality</span></th></tr></thead>
+        <tbody>
+          <tr><td><span class="l ko">세비야 (스페인)</span><span class="l en">Seville (Spain)</span></td><td>98.4%</td><td class="no"><span class="l ko">없음</span><span class="l en">none</span></td><td><span class="l ko">중심선 189 km 밖. 코로나·어둠 없음, 보호안경 계속</span><span class="l en">189 km from the centre line; no corona or darkness, glasses stay on</span></td></tr>
+          <tr><td><span class="l ko">기자 피라미드 (이집트)</span><span class="l en">Giza Pyramids (Egypt)</span></td><td>95.2%</td><td class="no"><span class="l ko">없음</span><span class="l en">none</span></td><td><span class="l ko">경계 164~175 km 밖. '피라미드 위 검은 태양'은 불가능</span><span class="l en">164-175 km outside the limit; no black Sun over the pyramids</span></td></tr>
+          <tr><td><span class="l ko">아스완 (이집트)</span><span class="l en">Aswan (Egypt)</span></td><td>99.8%</td><td class="no"><span class="l ko">없음</span><span class="l en">none</span></td><td><span class="l ko">남쪽 경계 13~15 km 밖. 북쪽 15 km면 개기식</span><span class="l en">13-15 km outside the southern limit; 15 km north enters the path</span></td></tr>
+          <tr><td><span class="l ko">몬나스티르 (튀니지)</span><span class="l en">Monastir (Tunisia)</span></td><td>99.9%</td><td class="no"><span class="l ko">없음</span><span class="l en">none</span></td><td><span class="l ko">경로 경계 약 10 km 밖. 수스·튀니스도 부분일식</span><span class="l en">About 10 km outside the edge; Sousse and Tunis are partial too</span></td></tr>
+          <tr><td><span class="l ko">알제 (알제리)</span><span class="l en">Algiers (Algeria)</span></td><td>99.8%</td><td class="no"><span class="l ko">없음</span><span class="l en">none</span></td><td><span class="l ko">경계 14 km 밖. 가까워도 코로나 없음</span><span class="l en">14 km outside the limit; close, but no corona</span></td></tr>
+          <tr><td><span class="l ko">그라나다 시내 (스페인)</span><span class="l en">Granada city (Spain)</span></td><td><span class="l ko">부분일식</span><span class="l en">partial</span></td><td class="no"><span class="l ko">없음</span><span class="l en">none</span></td><td><span class="l ko">그라나다주 남부 해안만 경로 안</span><span class="l en">Only Granada province's southern coast is in the path</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SAFETY ================= -->
+<section class="section section-light" id="safety">
+  <div class="wrap">
+    <p class="eyebrow">EYE SAFETY</p>
+    <h2><span class="l ko">눈 보호: ISO 12312-2 규칙</span><span class="l en">Eye safety: the ISO 12312-2 rules</span></h2>
+    <div class="rule-hero">
+      <p><span class="l ko">보호안경은 <span class="gold">부분일식 내내</span>. 맨눈은 <span class="gold">개기 동안(태양이 완전히 가려진 짧은 순간)만</span> 허용됩니다. 경로 밖(세비야·기자·아스완 등)에서는 단 1초도 맨눈으로 보지 마세요.</span><span class="l en">Glasses stay on through <span class="gold">every partial phase</span>. Naked-eye viewing is allowed <span class="gold">only during totality</span>, the brief moment the Sun is completely covered. Outside the path (Seville, Giza, Aswan...) never look without protection, not even for a second.</span></p>
+      <small><span class="l ko">근거: NASA Science Eclipse Viewing Safety · NASA GSFC (B. Ralph Chou) · U.S. National Park Service</span><span class="l en">Basis: NASA Science Eclipse Viewing Safety · NASA GSFC (B. Ralph Chou) · U.S. National Park Service</span></small>
+    </div>
+    <ol class="safety-list">
+      <li><span class="num">1</span><span><span class="l ko"><b>ISO 12312-2:2015</b> 인증 문구와 제조사 이름·주소가 표기된 제품만 쓰세요. NASA는 특정 브랜드를 인증하지 않습니다.</span><span class="l en">Use only viewers marked <b>ISO 12312-2:2015</b> with the manufacturer's name and address. NASA does not certify any brand.</span></span></li>
+      <li><span class="num">2</span><span><span class="l ko">일반 선글라스는 아무리 어두워도 금지입니다. 보호안경은 수천 배 더 어둡습니다. 그을린 유리, 노출 필름, CD도 금지.</span><span class="l en">Ordinary sunglasses are never safe, however dark. Eclipse glasses are thousands of times darker. Smoked glass, exposed film and CDs are not safe either.</span></span></li>
+      <li><span class="num">3</span><span><span class="l ko">쓰기 전에 긁힘·찢김·느슨한 틀을 확인하세요. 손상됐거나 2015년 이전에 만든 제품은 버리세요.</span><span class="l en">Inspect before use: discard anything scratched, torn, loose from its frame, or made before 2015.</span></span></li>
+      <li><span class="num">4</span><span><span class="l ko">아이는 보호자가 지켜보며 쓰게 하세요. 안경을 쓰는 사람은 안경 위에 보호안경을 씁니다.</span><span class="l en">Always supervise children. If you wear eyeglasses, put eclipse glasses on over them.</span></span></li>
+      <li><span class="num">5</span><span><span class="l ko">카메라·쌍안경·망원경은 앞단에 전용 태양필터 없이 절대 금지. 보호안경을 쓴 채 렌즈를 들여다봐도 눈이 다칩니다.</span><span class="l en">Never use an unfiltered camera, binoculars or telescope. Even with eclipse glasses on, the focused sunlight can burn through and injure your eye.</span></span></li>
+      <li><span class="num">6</span><span><span class="l ko">보호안경은 해를 보기 전에 쓰고, 시선을 돌린 뒤에 벗습니다.</span><span class="l en">Put glasses on before looking at the Sun, and turn away before taking them off.</span></span></li>
+      <li><span class="num">7</span><span><span class="l ko">개기 시작: 보호안경으로 봤을 때 태양이 더 이상 보이지 않으면 벗고, 첫 빛이 돌아오는 즉시 다시 쓰세요.</span><span class="l en">At totality: when no part of the Sun is visible through your glasses, take them off. The instant the first light returns, put them back on.</span></span></li>
+      <li><span class="num">8</span><span><span class="l ko">보호안경이 없으면 핀홀 투영법(구멍 카드로 그림자에 비추기)으로 간접 관측하세요. 구멍으로 해를 직접 보면 안 됩니다.</span><span class="l en">Without glasses, use indirect viewing: a pinhole card projecting the Sun onto the ground. Never look through the pinhole at the Sun.</span></span></li>
+    </ol>
+    <p class="src-note"><span class="l ko">출처 링크는 아래 '출처와 검증 노트'에 있습니다.</span><span class="l en">Source links are in the Sources section below.</span></p>
+  </div>
+</section>
+
+<!-- ================= CHECKLIST ================= -->
+<section class="section" id="checklist">
+  <div class="wrap">
+    <p class="eyebrow">BOOKING CHECKLIST</p>
+    <h2><span class="l ko">예약·이동 체크리스트</span><span class="l en">Booking and travel checklist</span></h2>
+    <p class="sub"><span class="l ko">실제 보도·공식 자료에서 확인한 함정만 모았습니다. 체크 상태는 이 브라우저에만 저장됩니다(외부 전송 없음).</span><span class="l en">Only pitfalls verified in reports and official sources. Your ticks are saved in this browser only; nothing is sent anywhere.</span></p>
+    <div class="chk-head"><span class="chk-progress" id="checkProgress">0 / 10</span></div>
+    <div class="chk-list">
+      <div class="chk-item"><input type="checkbox" id="chk1" data-check="c1"><label for="chk1"><b><span class="l ko">날짜: 8월 1일 밤에 경로 안에서 자야 합니다</span><span class="l en">Dates: sleep inside the path on the night of 1 August</span></b><span class="l ko">숙박은 8월 1일(일) 체크인, 8월 2일(월) 개기식이 끝난 뒤 체크아웃. '8월 2일 밤'부터 잡으면 이미 끝났습니다(스페인·모로코 오전, 이집트 정오~오후 1시).</span><span class="l en">Check in 1 Aug (Sun) and check out after totality on 2 Aug (Mon). Booking from the night of 2 Aug is too late: totality is morning in Spain and Morocco, midday to early afternoon in Egypt.</span></label></div>
+      <div class="chk-item"><input type="checkbox" id="chk2" data-check="c2"><label for="chk2"><b><span class="l ko">숙소 가격 급등과 조기 매진</span><span class="l en">Hotel price surge and early sell-outs</span></b><span class="l ko">유로뉴스(2026-08-27): 엘 팔마르 빌라 1박 €33,129, 타리파 1박 €11,090~13,260. 카디스 일부 호텔은 2027년 8월 예약을 임시 마감. 환불 가능 요금으로 일찍 잡거나 이집트·튀니지와 비교하세요.</span><span class="l en">Euronews (27 Aug 2026): a villa in El Palmar at €33,129 a night; Tarifa listings at €11,090-13,260. Some Cádiz hotels temporarily closed bookings for Aug 2027. Book a refundable rate early, or compare Egypt and Tunisia.</span></label></div>
+      <div class="chk-item"><input type="checkbox" id="chk3" data-check="c3"><label for="chk3"><b><span class="l ko">'매진'처럼 보여도 날짜가 막힌 것일 수 있습니다</span><span class="l en">"Sold out" may just be blocked dates</span></b><span class="l ko">호레카 카디스 회장은 가격을 아직 안 정해 검색에서 막아둔 것일 뿐, 숙소는 있을 것이라고 했습니다(La Voz del Sur, 2026-08-15). 취소 가능 예약 후 다시 확인하세요.</span><span class="l en">Cádiz's hotel association says many small hotels simply blocked dates while prices were undecided, and rooms will exist (La Voz del Sur, 15 Aug 2026). Hold a free-cancellation room and re-check.</span></label></div>
+      <div class="chk-item"><input type="checkbox" id="chk4" data-check="c4"><label for="chk4"><b><span class="l ko">개기식 당일 아침 이동은 금지, 출발도 늦게</span><span class="l en">No eclipse-morning drive-in; leave late afterwards</span></b><span class="l ko">전날 밤 경로 안에서 숙박하세요. 미국 2017·2024에서는 개기식 직후 15분 안에 모두 출발해 시골 도로가 6~12시간 막혔습니다. 2~3시간 쉬었다 출발하세요.</span><span class="l en">Sleep inside the path the night before. In the US in 2017 and 2024 everyone left within 15 minutes of totality and rural roads jammed for 6-12 hours. Wait two to three hours before leaving.</span></label></div>
+      <div class="chk-item"><input type="checkbox" id="chk5" data-check="c5"><label for="chk5"><b><span class="l ko">페리·국경: 세우타는 '바다'가 병목</span><span class="l en">Ferries and borders: Ceuta's bottleneck is the sea</span></b><span class="l ko">알헤시라스-세우타 쾌속 페리 약 1시간. 8월 초 Operation Paso del Estrecho로 혼잡하고 레반테 강풍에 결항될 수 있습니다. 전날 도착, 왕복 예약, 가능하면 도보 승선.</span><span class="l en">Fast ferry Algeciras-Ceuta about 1 h. Early August brings Operación Paso del Estrecho crowds, and levante gales can cancel sailings. Arrive the day before, book both legs, travel as a foot passenger if you can.</span></label></div>
+      <div class="chk-item"><input type="checkbox" id="chk6" data-check="c6"><label for="chk6"><b><span class="l ko">모로코 시계: 2026-09-20부터 연중 GMT</span><span class="l en">Morocco's clock: GMT all year since 20 Sep 2026</span></b><span class="l ko">탕허르 개기 시작은 현지 08:44 GMT(스페인 10:45 CEST보다 2시간 느린 시계). 옛 자료의 09:44는 UTC+1 시절 표기입니다. 항공·페리 시간표도 다시 확인하세요.</span><span class="l en">Totality in Tangier starts 08:44 GMT (two hours behind Spain's 10:45 CEST). Old tables showing 09:44 use the former UTC+1. Re-check flight and ferry timetables.</span></label></div>
+      <div class="chk-item"><input type="checkbox" id="chk7" data-check="c7"><label for="chk7"><b><span class="l ko">이집트 시계와 정오 더위</span><span class="l en">Egypt's clock and midday heat</span></b><span class="l ko">여름 시간제 EEST(UTC+3): 룩소르 13:02, 소하그 12:58 시작. 8월 평균 최고 37.8~41.2°C, 태양 고도 81~82°. 물·양산·그늘·전해질을 챙기세요.</span><span class="l en">Summer time EEST (UTC+3): Luxor starts 13:02, Sohag 12:58. August mean highs 37.8-41.2°C with the Sun 81-82° up. Bring water, shade, a hat and electrolytes.</span></label></div>
+      <div class="chk-item"><input type="checkbox" id="chk8" data-check="c8"><label for="chk8"><b><span class="l ko">여권·비자: 이집트는 무비자 아님</span><span class="l en">Passport and visa: Egypt needs a visa</span></b><span class="l ko">스페인(쉥겐) 90일, 모로코 90일, 튀니지 90일 무비자(외교부 사증면제 현황 2026-11). 이집트는 일반 여권 무비자 아님: 전자비자 또는 도착비자. 출발 전 주이집트 한국대사관·외교부에서 확인하세요.</span><span class="l en">Visa-free for Korean passports: Spain (Schengen) 90 days, Morocco 90 days, Tunisia 90 days (MOFA visa-exemption list, Nov 2026). Egypt is not visa-free for ordinary passports: e-Visa or visa on arrival. Confirm with Korea's embassy before departure.</span></label></div>
+      <div class="chk-item"><input type="checkbox" id="chk9" data-check="c9"><label for="chk9"><b><span class="l ko">여행경보: 리비아는 여행금지(4단계)</span><span class="l en">Travel advisories: Libya is a level 4 ban</span></b><span class="l ko">외교부 0404.go.kr 최신 확인. 스페인 1단계(2026-12-23). 리비아는 4단계 여행금지(2027-07-31까지 연장): 벵가지 6분 09초라도 계획 금지. 수단·예멘·소말리아도 금지. 이집트·튀니지·모로코는 접경·사막 지역 단계가 더 높습니다.</span><span class="l en">Check 0404.go.kr. Spain level 1 (23 Dec 2026). Libya level 4 travel ban (extended to 31 Jul 2027): do not plan Benghazi's 6m 09s. Sudan, Yemen and Somalia are banned too. Egypt, Tunisia and Morocco have higher levels in border and desert zones.</span></label></div>
+      <div class="chk-item"><input type="checkbox" id="chk10" data-check="c10"><label for="chk10"><b><span class="l ko">보호안경과 취소 규정</span><span class="l en">Glasses and cancellation terms</span></b><span class="l ko">ISO 12312-2 보호안경을 미리 사고 여분 1개 더 챙기세요. 항공·열차·페리 취소 규정과 여행자보험(항공 지연·천재지변 담보)을 확인하세요. 2027년 항공권 가격은 이 도구에서 검증하지 않았습니다.</span><span class="l en">Buy ISO 12312-2 glasses early and pack a spare. Check air, rail and ferry change rules and travel insurance (delay and force-majeure cover). 2027 airfares were not verified in this tool.</span></label></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SYDNEY 2028 ================= -->
+<section class="section section-light" id="sydney">
+  <div class="wrap">
+    <div class="next-eclipse">
+      <p class="eyebrow">NEXT ECLIPSE · 2028-07-22</p>
+      <h2><span class="l ko">다음은 2028-07-22 (토) 시드니</span><span class="l en">Next up: Saturday 22 July 2028, Sydney</span></h2>
+      <p><span class="l ko">이 플래너는 같은 데이터 스키마(meta · locations · scoring)로 다음 개기일식용 페이지도 그대로 만들 수 있습니다. 시드니 도심이 경로 안에 들어와 3분 48초의 개기를 봅니다.</span><span class="l en">The same data schema (meta · locations · scoring) builds the next eclipse page with no redesign. Central Sydney sits in the path with 3m 48s of totality.</span></p>
+      <div class="ne-facts">
+        <div class="ne-fact"><b>3<span class="l ko">분</span><span class="l en">m</span> 48<span class="l ko">초</span><span class="l en">s</span></b><span><span class="l ko">시드니 도심 개기시간</span><span class="l en">Totality, Sydney CBD</span></span></div>
+        <div class="ne-fact"><b>13:59 - 14:03</b><span><span class="l ko">개기 (AEST, UTC+10)</span><span class="l en">Totality (AEST, UTC+10)</span></span></div>
+        <div class="ne-fact"><b>14:01</b><span><span class="l ko">최대식 · 태양 고도 29° 북북서</span><span class="l en">Maximum · Sun 29° NNW</span></span></div>
+        <div class="ne-fact"><b>12:40 - 15:14</b><span><span class="l ko">부분식 포함 전체 진행</span><span class="l en">Whole eclipse, partial to partial</span></span></div>
+        <div class="ne-fact"><b>1.024</b><span><span class="l ko">식분 (timeanddate)</span><span class="l en">Magnitude (timeanddate)</span></span></div>
+      </div>
+      <pre aria-label="Reusable data schema example">{
+  "meta": { "eventId": "2028-07-22", "greatestUtc": "2028-07-22T04:01:00Z" },
+  "locations": [
+    { "id": "sydney", "nameKo": "시드니", "nameEn": "Sydney", "countryId": "au",
+      "inPath": true, "totalitySec": 228, "timeLocal": "13:59", "utcOffset": 10,
+      "sunAlt": 29, "cloudPct": null, "tempC": null }
+  ],
+  "scoring": { "baseWeights": { "longest": { "T": 0.55, "C": 0.20, "K": 0.05, "A": 0.20 } } }
+}</pre>
+      <p class="fine" style="color:#aebbe0"><span class="l ko">위 코드는 스키마 설명용 예시입니다(2028년 시드니의 구름·기온 값은 아직 검증하지 않음).</span><span class="l en">The snippet is an illustrative schema example; Sydney 2028 cloud and temperature values are not yet verified.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SOURCES ================= -->
+<section class="section" id="sources">
+  <div class="wrap">
+    <p class="eyebrow">SOURCES &amp; METHOD</p>
+    <h2><span class="l ko">출처와 검증 노트</span><span class="l en">Sources and method</span></h2>
+    <p class="sub"><span class="l ko">모든 수치는 2027-01-02(KST)에 공개 출처에서 확인했습니다. 출처마다 ΔT와 달 가장자리 모델이 달라 개기시간이 ±1~3초 다를 수 있습니다. 표와 랭킹은 Eclipse Seconds(도시 중심, NASA Besselian elements) 값으로 통일했습니다.</span><span class="l en">Every figure was checked against public sources on 2 Jan 2027 (KST). Durations differ by ±1-3 s between sources because of ΔT and lunar-limb modelling. Tables and rankings use Eclipse Seconds town-centre values (NASA Besselian elements) consistently.</span></p>
+
+    <div class="src-group"><span class="l ko">천문 · 시간</span><span class="l en">Astronomy &amp; times</span></div>
+    <div class="src-grid">
+      <div class="src-item"><a href="https://eclipse.gsfc.nasa.gov/OH/OH2027.html" target="_blank" rel="noopener noreferrer">NASA GSFC · Eclipses During 2027</a> <span class="l ko">- 최대식 10:07 UT(TD 10:07:50), 식분 1.07903, 경로 폭 258 km, 중심선 6분 23초, 태양 고도 82°</span><span class="l en">- greatest eclipse 10:07 UT (10:07:50 TD), magnitude 1.07903, path width 258 km, central duration 6m 23s, Sun 82°</span></div>
+      <div class="src-item"><a href="https://eclipsewise.com/solar/SEprime/2001-2100/SE2027Aug02Tprime.html" target="_blank" rel="noopener noreferrer">EclipseWise (Fred Espenak) · 2027 Aug 02</a> <span class="l ko">- 최대 지속 6m23.24s, 26.8N 31.1E, 10:00:21 UT1(소하그 인근)</span><span class="l en">- greatest duration 6m 23.24s at 26.8N 31.1E, 10:00:21 UT1 (near Sohag)</span></div>
+      <div class="src-item"><a href="https://en.wikipedia.org/wiki/Solar_eclipse_of_August_2,_2027" target="_blank" rel="noopener noreferrer">Wikipedia · Solar eclipse of August 2, 2027</a> <span class="l ko">- 도시별 현지 시각·개기시간·식분 표, 부분식 도시(카이로 94.79%)</span><span class="l en">- city timetable of local times, durations and magnitudes; partial cities (Cairo 94.79%)</span></div>
+      <div class="src-item"><a href="https://eclipseseconds.com/2027/spain" target="_blank" rel="noopener noreferrer">Eclipse Seconds · Spain / Morocco / Tunisia / Egypt</a> <span class="l ko">- 도시 중심 개기시간·태양 고도·NASA POWER 8월 구름량(2001-2025), 타리파·스팍스 공항 정보</span><span class="l en">- town-centre totality, Sun altitude, NASA POWER August cloud (2001-2025), airport notes for Tarifa and Sfax</span></div>
+      <div class="src-item"><a href="https://astronomia.ign.es/eclipses-de-sol-y-luna/eclipse-total-sol-de-2-de-agosto-2027" target="_blank" rel="noopener noreferrer">IGN España · Eclipse total de 2 de agosto de 2027</a> <span class="l ko">- 세우타 4m48s(스페인 최장), 카디스 2m54s, 말라가 1m48s, 멜리야 4m34s, 스페인 개기 구역</span><span class="l en">- Ceuta 4m 48s (Spain's longest), Cádiz 2m 54s, Málaga 1m 48s, Melilla 4m 34s; Spain's totality zone</span></div>
+      <div class="src-item"><a href="https://findtotality.com/path-of-totality-2027/" target="_blank" rel="noopener noreferrer">FindTotality · Path of totality 2027</a> <span class="l ko">- ERA5 8월 초 구름, 세비야·그라나다·알메리아 시내는 경로 밖, 모로코 GMT 복귀(2026-09-20)</span><span class="l en">- ERA5 early-August cloud, Seville/Granada/Almería cities outside the path, Morocco's return to GMT (20 Sep 2026)</span></div>
+      <div class="src-item"><a href="https://www.timeanddate.com/eclipse/in/spain?iso=20270802" target="_blank" rel="noopener noreferrer">timeanddate.com · eclipse pages</a> <span class="l ko">- 스페인·모로코·튀니지·이집트 현지 시각, 도시별 개기시간, 평균 구름(2000년 이후 자료), 예보는 14일 전부터</span><span class="l en">- local times and durations, average cloud (since 2000), forecasts from 14 days before</span></div>
+      <div class="src-item"><a href="https://www.spainsolareclipse.com/egypt/" target="_blank" rel="noopener noreferrer">SpainSolarEclipse.com · Egypt / Tunisia / Getting there</a> <span class="l ko">- 소하그 6m22s·룩소르 6m20s·아스완 99.84% 부분, 스팍스 5m39s·제르바 4m42s·몬나스티르 99.93% 부분, 공항·페리·철도 안내</span><span class="l en">- Sohag 6m 22s, Luxor 6m 20s, Aswan 99.84% partial; Sfax 5m 39s, Djerba 4m 42s, Monastir 99.93% partial; airport, ferry and rail notes</span></div>
+      <div class="src-item"><a href="https://eclipseando.com/en/egypt/" target="_blank" rel="noopener noreferrer">Eclipseando · Egypt / Tunisia</a> <span class="l ko">- 기르가·소하그 6m23s, 아스완 99.8% 부분, 스팍스 5m39s, 제르바 4m41s, 몬나스티르·튀니스 부분</span><span class="l en">- Girga/Sohag 6m 23s, Aswan 99.8% partial, Sfax 5m 39s, Djerba 4m 41s, Monastir and Tunis partial</span></div>
+      <div class="src-item"><a href="https://6minutesolareclipse.com/giza/" target="_blank" rel="noopener noreferrer">6minutesolareclipse.com · Giza / Aswan / Siwa / Ceuta</a> <span class="l ko">- 기자 95.19%(중심선 292 km, 경계 164 km 밖), 아스완 99.84%(경계 13~15 km 밖), 시와 5m31s·태양 고도 76°, 세우타 4m48s</span><span class="l en">- Giza 95.19% (292 km from centre line, 164 km outside the limit), Aswan 99.84% (13-15 km outside), Siwa 5m 31s at Sun 76°, Ceuta 4m 48s</span></div>
+      <div class="src-item"><a href="https://theskylive.com/solar-eclipse?geoid=2510911&amp;id=2027-08-02" target="_blank" rel="noopener noreferrer">TheSkyLive · Seville 2027 eclipse</a> <span class="l ko">- 세비야 부분일식 98.40%, 최대 10:47 CEST, 태양 고도 38°</span><span class="l en">- Seville partial eclipse 98.40%, maximum 10:47 CEST, Sun 38°</span></div>
+      <div class="src-item"><a href="https://thisis-egypt.com/nile-cruises/eclipse-2027/times" target="_blank" rel="noopener noreferrer">This is Egypt · 2027 eclipse times</a> <span class="l ko">- 기자 95.22%, 카이로 94.8%, 이집트 도시별 시각·태양 고도</span><span class="l en">- Giza 95.22%, Cairo 94.8%, Egyptian town times and Sun altitudes</span></div>
+      <div class="src-item"><a href="https://nationaleclipse.com/cities/lists/2027-total-solar-eclipse-cities.html" target="_blank" rel="noopener noreferrer">NationalEclipse.com · 2027 cities</a> <span class="l ko">- NASA Espenak 기반 도시별 개기 시작·시간, 모로코 GMT 보정 표</span><span class="l en">- NASA Espenak-based town times, corrected for Morocco's GMT</span></div>
+    </div>
+
+    <div class="src-group"><span class="l ko">기후 · 기온</span><span class="l en">Climate &amp; temperature</span></div>
+    <div class="src-grid">
+      <div class="src-item"><a href="https://www.aemet.es/en/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=5973" target="_blank" rel="noopener noreferrer">AEMET · Valores climatológicos normales</a> <span class="l ko">- 카디스 8월 최고 27.9°C, 타리파 24.5°C, 세우타 28.5°C, 말라가 31.5°C, 세비야 36.2°C, 베헤르 29.7°C</span><span class="l en">- August highs: Cádiz 27.9°C, Tarifa 24.5°C, Ceuta 28.5°C, Málaga 31.5°C, Seville 36.2°C, Vejer 29.7°C</span></div>
+      <div class="src-item"><a href="https://climatetables.com/" target="_blank" rel="noopener noreferrer">climatetables.com (WMO / NOAA / AEMET normals)</a> <span class="l ko">- 지브롤터 28.4°C, 에스테포나 30.0°C, 룩소르 41.2°C, 카이로 34.9°C, 스팍스 33.4°C, 제르바 33.5°C, 아스완 41.9°C, 소하그 37.8°C, 시와 37.0°C, 탕허르 28.6°C</span><span class="l en">- Gibraltar 28.4°C, Estepona 30.0°C, Luxor 41.2°C, Cairo 34.9°C, Sfax 33.4°C, Djerba 33.5°C, Aswan 41.9°C, Sohag 37.8°C, Siwa 37.0°C, Tangier 28.6°C</span></div>
+      <div class="src-item"><a href="https://weatherandclimate.com/morocco/chefchaouen/august" target="_blank" rel="noopener noreferrer">WeatherAndClimate · Chefchaouen August</a> <span class="l ko">- 셰프샤우엔 8월 평균 최고 30.0°C (ERA5, 1991-2020)</span><span class="l en">- Chefchaouen August mean high 30.0°C (ERA5, 1991-2020)</span></div>
+      <div class="src-item"><a href="https://www.tiempodehoy.es/clima/vejer-de-la-frontera" target="_blank" rel="noopener noreferrer">TiempoDeHoy · Vejer de la Frontera</a> <span class="l ko">- AEMET 1991-2020 베헤르 8월 평균 최고 29.7°C</span><span class="l en">- AEMET 1991-2020 Vejer August mean high 29.7°C</span></div>
+      <div class="src-item"><a href="https://eclipsewise.com/" target="_blank" rel="noopener noreferrer">Eclipse condition notes (via search)</a> <span class="l ko">- 시와 NASA POWER 8월 초 구름 약 10%(2001-2024 평균), 먼지 위험</span><span class="l en">- Siwa early-August NASA POWER cloud about 10% (2001-2024 mean), dust risk</span></div>
+    </div>
+
+    <div class="src-group"><span class="l ko">여행 · 환승 · 숙박</span><span class="l en">Travel, transfers &amp; lodging</span></div>
+    <div class="src-grid">
+      <div class="src-item"><a href="https://www.euronews.com/2026/08/27/2027-eclipse-sends-prices-soaring-up-to-33129-a-night-in-el-palmar" target="_blank" rel="noopener noreferrer">Euronews (2026-08-27) · 2027 eclipse sends prices soaring</a> <span class="l ko">- 엘 팔마르 1박 €33,129, 타리파 €11,090~13,260, 카디스 호텔 예약 일시 마감</span><span class="l en">- El Palmar €33,129 a night, Tarifa €11,090-13,260, Cádiz hotels temporarily closing bookings</span></div>
+      <div class="src-item"><a href="https://www.elperiodico.com/es/sociedad/20260813/locura-eclipse-proximo-agosto-dispara-precios-hoteles-cadiz-133332887" target="_blank" rel="noopener noreferrer">El Periódico (2026-08-13)</a> <span class="l ko">- 타리파 숙소 매진·대기 명단, 카디스 호텔 1박 €824(평균의 4배)</span><span class="l en">- Tarifa sold out with waiting lists; Cádiz hotel €824 a night (4x the August average)</span></div>
+      <div class="src-item"><a href="https://www.diariodecadiz.es/vivir_en_cadiz/eclipse-2027-dispara-pisos-turisticos-cadiz-noche_0_2007733249.html" target="_blank" rel="noopener noreferrer">Diario de Cádiz (2026-08-18)</a> <span class="l ko">- Booking "99% 예약 불가" 표시, 베헤르·바르바테 고가 매물</span><span class="l en">- Booking showing "99% unavailable", Vejer and Barbate listings in the tens of thousands of euros</span></div>
+      <div class="src-item"><a href="https://www.lavozdelsur.es/ediciones/provincia-cadiz/el-eclipse-total-en-agosto-de-2027-desata-precios-de-otra-galaxia-en-la-provincia-de-cadiz-donde-habra-franja-completa.html" target="_blank" rel="noopener noreferrer">La Voz del Sur (2026-08-15)</a> <span class="l ko">- 호레카 카디스: 가격 미정으로 날짜를 막아둔 것, 숙소는 있을 것</span><span class="l en">- Horeca Cádiz: dates blocked while prices are undecided; rooms will exist</span></div>
+      <div class="src-item"><a href="https://www.spainsolareclipse.com/getting-there/" target="_blank" rel="noopener noreferrer">SpainSolarEclipse.com · Getting there</a> <span class="l ko">- 공항별 수용력, 알헤시라스-세우타 페리 약 1시간, Operation Paso del Estrecho, 출국 정체</span><span class="l en">- airport capacity, Algeciras-Ceuta ferry about 1 h, Operación Paso del Estrecho, exit jams</span></div>
+      <div class="src-item"><a href="https://discoversiwa.com/how-to-get-to-siwa" target="_blank" rel="noopener noreferrer">Discover Siwa (2026-11-21) · How to get to Siwa</a> <span class="l ko">- 시와 상업 항공편·기차 없음, 카이로 750 km 약 9시간, 알렉산드리아 600 km 약 7.5시간, 마르사 마트루 300 km 약 3시간 45분</span><span class="l en">- no scheduled flights or train to Siwa; Cairo 750 km about 9 h; Alexandria 600 km about 7.5 h; Marsa Matruh 300 km about 3 h 45 min</span></div>
+      <div class="src-item"><a href="https://www.closestairportto.com/city/egypt/sohag/" target="_blank" rel="noopener noreferrer">ClosestAirportTo · Sohag</a> <span class="l ko">- HMB 24.3 km 약 40분, LXR 205.7 km 약 2시간 30분, HRG 352 km 약 4시간 19분</span><span class="l en">- HMB 24.3 km about 40 min; LXR 205.7 km about 2 h 30 min; HRG 352 km about 4 h 19 min</span></div>
+      <div class="src-item"><a href="https://airport-luxor.com/airport-to-downtown/" target="_blank" rel="noopener noreferrer">Luxor Airport · airport to downtown</a> <span class="l ko">- 룩소르 공항 도심 8 km, 택시 10~20분, 대중교통 없음</span><span class="l en">- Luxor airport 8 km from downtown, taxi 10-20 min, no public transport link</span></div>
+      <div class="src-item"><a href="https://www.thetunisiaguide.com/airport-transfers/djerba-zarzis-airport-transfer/" target="_blank" rel="noopener noreferrer">The Tunisia Guide · Djerba airport transfers</a> <span class="l ko">- DJE에서 후움트 수크 9~10 km 15~20분, 리조트 지역 20~28 km 25~35분</span><span class="l en">- DJE to Houmt Souk 9-10 km, 15-20 min; resort belt 20-28 km, 25-35 min</span></div>
+      <div class="src-item"><a href="https://6minutesolareclipse.com/ceuta/" target="_blank" rel="noopener noreferrer">6minutesolareclipse.com · Ceuta</a> <span class="l ko">- 세우타는 상업 공항 없음, 알헤시라스 페리 약 1시간, 8월 해협 혼잡</span><span class="l en">- no commercial airport in Ceuta; Algeciras ferry about 1 h; busy August strait</span></div>
+    </div>
+
+    <div class="src-group"><span class="l ko">안전 · 비자 · 여행경보 · 다음 일식</span><span class="l en">Safety, visas, advisories &amp; next eclipse</span></div>
+    <div class="src-grid">
+      <div class="src-item"><a href="https://science.nasa.gov/eclipses/safety/" target="_blank" rel="noopener noreferrer">NASA Science · Eclipse Viewing Safety</a> <span class="l ko">- ISO 12312-2, 선글라스 금지, 개기만 맨눈, 아이 감독, 필터 없는 광학기기 금지, 핀홀</span><span class="l en">- ISO 12312-2, no sunglasses, naked eye only in totality, supervise children, no unfiltered optics, pinhole</span></div>
+      <div class="src-item"><a href="https://eclipse.gsfc.nasa.gov/SEhelp/safety2.html" target="_blank" rel="noopener noreferrer">NASA GSFC · Eye Safety During Solar Eclipses (B. Ralph Chou)</a> <span class="l ko">- 99% 가려진 부분식도 망막 화상 위험</span><span class="l en">- even 99% obscured partial phases can cause retinal burns</span></div>
+      <div class="src-item"><a href="https://www.nps.gov/articles/eclipsesafety.htm" target="_blank" rel="noopener noreferrer">U.S. National Park Service · Eclipse safety</a> <span class="l ko">- ISO 12312-2:2015 표기와 제조사 이름·주소, 2015년 이전 제품·손상 제품 폐기</span><span class="l en">- ISO 12312-2:2015 mark with maker name and address; discard damaged or pre-2015 viewers</span></div>
+      <div class="src-item"><a href="https://www.cg.gov.ma/en/node/13036" target="_blank" rel="noopener noreferrer">Kingdom of Morocco (2026-09-18) · Return to GMT</a> <span class="l ko">- 2026-09-20 02:00부터 연중 GMT(UTC+0) 복귀, 칙령 2.26.530</span><span class="l en">- permanent return to GMT (UTC+0) at 02:00 on 20 Sep 2026, Decree 2.26.530</span></div>
+      <div class="src-item"><a href="https://www.timeanddate.com/news/time/morocco-abolish-dst.html" target="_blank" rel="noopener noreferrer">timeanddate · Morocco abolishes DST</a> <span class="l ko">- 모로코 2026-09-20 이후 연중 GMT, 라마단 시계 변경도 끝</span><span class="l en">- Morocco stays on GMT after 20 Sep 2026, ending the Ramadan clock change too</span></div>
+      <div class="src-item"><a href="https://www.eknews.net/ambassador_uk/35616747" target="_blank" rel="noopener noreferrer">외교부 해외안전여행(0404.go.kr) 여행경보 조정 (2026-12-29 게재)</a> <span class="l ko">- 스페인 전역 1단계 유지, 여행금지 11개국(리비아·수단·예멘·소말리아 등) 2027-07-31까지 연장</span><span class="l en">- Spain stays level 1; travel bans on 11 countries (Libya, Sudan, Yemen, Somalia and others) extended to 31 Jul 2027</span></div>
+      <div class="src-item"><a href="https://mgr.0404.go.kr/bbs/contsPst/MST0000000000113/13/detail" target="_blank" rel="noopener noreferrer">외교부 해외안전여행 · 사증면제 현황 (2026-11 기준)</a> <span class="l ko">- 스페인 90일, 모로코 90일, 튀니지 90일 무비자, 이집트 일반여권 X(비자 필요)</span><span class="l en">- Spain 90 days, Morocco 90 days, Tunisia 90 days visa-free; Egypt not visa-free for ordinary passports</span></div>
+      <div class="src-item"><a href="https://www.timeanddate.com/eclipse/in/australia/sydney?iso=20280722" target="_blank" rel="noopener noreferrer">timeanddate · Sydney 2028 eclipse</a> <span class="l ko">- 2028-07-22 시드니 개기 3분 48초, 최대 14:01 AEST, 식분 1.024</span><span class="l en">- 22 Jul 2028 Sydney totality 3m 48s, maximum 14:01 AEST, magnitude 1.024</span></div>
+      <div class="src-item"><a href="https://australianeclipse.com/cities/sydney/" target="_blank" rel="noopener noreferrer">Australian Eclipse · Sydney 2028</a> <span class="l ko">- 시드니 개기 13:59~14:03, 태양 고도 29° 북북서, 부분식 12:40~15:14</span><span class="l en">- Sydney totality 13:59-14:03, Sun 29° NNW, partial 12:40-15:14</span></div>
+    </div>
+
+    <div class="disclaimer">
+      <span class="l ko"><b>유의:</b> 이 페이지는 정보 제공용 의사결정 도구이며 예보, 법률, 의료, 비자 자문이 아닙니다. 구름 수치는 과거 기후 평균입니다. 실제 일기예보(개기식 약 14일 전부터), 여행경보, 입국·비자 규정, 항공·페리 일정은 출발 전 공식 출처(0404.go.kr, 주한 공관, 항공사)에서 다시 확인하세요. 2027년 항공권 가격과 개기식 당일의 실제 날씨는 이 도구에서 검증하지 않았습니다. 이 파일은 외부 요청 0건, 추적·로그인 없음으로 동작합니다.</span>
+      <span class="l en"><b>Note:</b> This page is an informational decision aid, not a weather, legal, medical or visa advice service. Cloud figures are historical climate averages. Re-check real forecasts (from about 14 days before), travel advisories, entry rules and flight or ferry schedules with official sources before you travel. 2027 airfares and actual eclipse-day weather were not verified here. This file makes zero external requests and has no tracking or login.</span>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>2027-08-02 <span class="l ko">개기일식 의사결정 플래너</span><span class="l en">Total Solar Eclipse Decision Planner</span></span>
+    <span><span class="l ko">검증일 2027-01-02 · 정적 단일 파일 · 무료 · 추적 없음</span><span class="l en">Verified 2 Jan 2027 · single static file · free · no tracking</span></span>
+  </div>
+</footer>
+
+<!-- ================= MONETIZATION HOOKS (INACTIVE) =================
+     This file makes ZERO network requests: no ads, no affiliate links, no analytics.
+     The slots below are hidden placeholders only. To activate later (after domain +
+     partner approval), add the provider script in <head>, remove the hidden attribute,
+     and fill the slot with approved links. Keep a clear disclosure next to any ad or
+     affiliate link. Do not hard-code fake partners or trackers.
+       - AdSense hook:   #slot-adsense-top, #slot-adsense-mid, #slot-adsense-bottom
+       - Affiliate hook: #slot-affiliate-hotels, #slot-affiliate-flights, #slot-affiliate-gear
+  =================================================================== -->
+<aside id="slot-adsense-top" class="ad-slot" data-slot="adsense-top" data-ad-client="ca-pub-REPLACE_ME" hidden aria-hidden="true"></aside>
+<aside id="slot-adsense-mid" class="ad-slot" data-slot="adsense-mid" data-ad-client="ca-pub-REPLACE_ME" hidden aria-hidden="true"></aside>
+<aside id="slot-adsense-bottom" class="ad-slot" data-slot="adsense-bottom" data-ad-client="ca-pub-REPLACE_ME" hidden aria-hidden="true"></aside>
+<aside id="slot-affiliate-hotels" class="affiliate-slot" data-slot="affiliate-hotels" data-partner="REPLACE_ME" hidden aria-hidden="true"></aside>
+<aside id="slot-affiliate-flights" class="affiliate-slot" data-slot="affiliate-flights" data-partner="REPLACE_ME" hidden aria-hidden="true"></aside>
+<aside id="slot-affiliate-gear" class="affiliate-slot" data-slot="affiliate-gear" data-partner="REPLACE_ME" hidden aria-hidden="true"></aside>
+
+<script type="application/json" id="eclipse-data">{
+  "meta": {
+    "eventId": "2027-08-02",
+    "dateIso": "2027-08-02",
+    "weekdayKo": "월요일",
+    "weekdayEn": "Monday",
+    "greatestUtc": "2027-08-02T10:07:00Z",
+    "greatestNoteKo": "NASA 최대식 10:07 UT (TD 10:07:50), 이집트 룩소르 인근 25.5N 33.2E",
+    "greatestNoteEn": "NASA greatest eclipse 10:07 UT (10:07:50 TD), near Luxor, Egypt at 25.5N 33.2E",
+    "longestSec": 383,
+    "longestTextKo": "6분 23초",
+    "longestTextEn": "6m 23s",
+    "pathWidthKm": 258,
+    "magnitude": 1.079,
+    "gamma": 0.142,
+    "greatestPoint": {
+      "lat": 25.5,
+      "lon": 33.2
+    },
+    "greatestDurationPoint": {
+      "lat": 26.81,
+      "lon": 31.13,
+      "utc": "10:00:21 UT"
+    },
+    "verifiedOn": "2027-01-02",
+    "cloudDatasetKo": "NASA POWER 8월 평균 구름량(2001-2025), Eclipse Seconds 정리",
+    "cloudDatasetEn": "NASA POWER mean August cloud amount (2001-2025), compiled by Eclipse Seconds",
+    "tempDatasetKo": "8월 평균 일최고기온(°C) - AEMET / WMO 1991-2020 / NOAA 기후값",
+    "tempDatasetEn": "Mean daily maximum temperature in August (C) - AEMET / WMO 1991-2020 / NOAA normals",
+    "nextEclipse": {
+      "dateIso": "2028-07-22",
+      "weekdayKo": "토요일",
+      "weekdayEn": "Saturday",
+      "cityKo": "시드니",
+      "cityEn": "Sydney",
+      "countryKo": "호주",
+      "countryEn": "Australia",
+      "totalitySec": 228,
+      "startLocal": "13:59",
+      "maxLocal": "14:01",
+      "endLocal": "14:03",
+      "partialStartLocal": "12:40",
+      "partialEndLocal": "15:14",
+      "tzKo": "AEST (UTC+10)",
+      "tzEn": "AEST (UTC+10)",
+      "sunAlt": 29,
+      "sunDirKo": "북북서",
+      "sunDirEn": "NNW",
+      "magnitude": 1.024,
+      "maxUtc": "2028-07-22T04:01:00Z"
+    }
+  },
+  "countries": [
+    {
+      "id": "es",
+      "nameKo": "스페인",
+      "nameEn": "Spain",
+      "color": "#f87171"
+    },
+    {
+      "id": "gi",
+      "nameKo": "지브롤터",
+      "nameEn": "Gibraltar",
+      "color": "#c084fc"
+    },
+    {
+      "id": "ma",
+      "nameKo": "모로코",
+      "nameEn": "Morocco",
+      "color": "#2dd4bf"
+    },
+    {
+      "id": "tn",
+      "nameKo": "튀니지",
+      "nameEn": "Tunisia",
+      "color": "#fbbf24"
+    },
+    {
+      "id": "eg",
+      "nameKo": "이집트",
+      "nameEn": "Egypt",
+      "color": "#38bdf8"
+    }
+  ],
+  "scoring": {
+    "maxTotalitySec": 382,
+    "tempMaxC": 41.2,
+    "tempMinC": 24.5,
+    "clearBaseCloud": 70,
+    "clearRangeCloud": 30,
+    "heatThresholdC": 28,
+    "heatPerDegree": 3.0,
+    "heatFamilyScale": 1.3,
+    "heatMaxTol": 5,
+    "baseWeights": {
+      "longest": {
+        "T": 0.55,
+        "C": 0.2,
+        "K": 0.05,
+        "A": 0.2
+      },
+      "clear": {
+        "T": 0.3,
+        "C": 0.45,
+        "K": 0.08,
+        "A": 0.17
+      },
+      "cool": {
+        "T": 0.2,
+        "C": 0.15,
+        "K": 0.45,
+        "A": 0.2
+      },
+      "access": {
+        "T": 0.15,
+        "C": 0.15,
+        "K": 0.25,
+        "A": 0.45
+      }
+    },
+    "modifiers": {
+      "family": {
+        "F": 0.2,
+        "A": 0.05,
+        "K": 0.05
+      },
+      "crowdLow": {
+        "V": 0.2
+      },
+      "comfort": {
+        "F": 0.15
+      }
+    },
+    "labels": {
+      "T": {
+        "ko": "개기시간",
+        "en": "Totality"
+      },
+      "C": {
+        "ko": "맑은 하늘",
+        "en": "Clear sky"
+      },
+      "K": {
+        "ko": "시원함",
+        "en": "Cooler"
+      },
+      "A": {
+        "ko": "접근성",
+        "en": "Access"
+      },
+      "F": {
+        "ko": "가족 편의",
+        "en": "Family comfort"
+      },
+      "V": {
+        "ko": "가성비·한적",
+        "en": "Value & quiet"
+      }
+    }
+  },
+  "locations": [
+    {
+      "id": "ceuta",
+      "nameKo": "세우타",
+      "nameEn": "Ceuta",
+      "countryId": "es",
+      "lat": 35.889,
+      "lon": -5.305,
+      "inPath": true,
+      "totalitySec": 288,
+      "obscurationPct": 100.0,
+      "timeLocal": "10:45",
+      "timeKind": "start",
+      "utcOffset": 2,
+      "tzKo": "CEST (UTC+2)",
+      "tzEn": "CEST (UTC+2)",
+      "sunAlt": 38,
+      "cloudPct": 22,
+      "tempC": 28.5,
+      "airportCode": "GIB·XRY·AGP",
+      "airportKo": "상업 공항 없음 (헬리콥터장만)",
+      "airportEn": "No commercial airport (heliport only)",
+      "transferKo": "알헤시라스에서 페리 약 1시간 · GIB/XRY/AGP 공항 + 페리. 8월 초 해협 혼잡과 강풍으로 전날 입성 권장",
+      "transferEn": "Ferry from Algeciras about 1 h; pair GIB/XRY/AGP with the ferry. Cross the day before: August strait traffic and wind can delay sailings",
+      "accessScore": 68,
+      "amenityScore": 70,
+      "crowdScore": 4,
+      "advisoryKo": "외교부 스페인 전역 1단계(여행유의, 2026-12 기준)",
+      "advisoryEn": "Korea MOFA: Spain level 1 (travel with caution, as of Dec 2026)",
+      "noteKo": "스페인 영토 최장 개기식. 몬테 아초·지중해 공원 쪽에서 동쪽 시야 확보. 모로코와 시차 주의(8월 모로코는 UTC+0).",
+      "noteEn": "Longest totality on Spanish soil. Monte Hacho and Parque del Mediterraneo give open eastern sky. Watch the Morocco time difference (UTC+0 in August).",
+      "regionKo": "스페인령 북아프리카 해안",
+      "regionEn": "Spanish North African coast"
+    },
+    {
+      "id": "tarifa",
+      "nameKo": "타리파",
+      "nameEn": "Tarifa",
+      "countryId": "es",
+      "lat": 36.014,
+      "lon": -5.604,
+      "inPath": true,
+      "totalitySec": 279,
+      "obscurationPct": 100.0,
+      "timeLocal": "10:45",
+      "timeKind": "start",
+      "utcOffset": 2,
+      "tzKo": "CEST (UTC+2)",
+      "tzEn": "CEST (UTC+2)",
+      "sunAlt": 38,
+      "cloudPct": 19,
+      "tempC": 24.5,
+      "airportCode": "GIB·XRY·AGP",
+      "airportKo": "지브롤터 GIB",
+      "airportEn": "Gibraltar GIB",
+      "transferKo": "GIB 28 km 약 30분 · XRY 91 km 약 1.5시간 · AGP 123 km 약 2시간",
+      "transferEn": "GIB 28 km about 30 min; XRY 91 km about 1.5 h; AGP 123 km about 2 h",
+      "accessScore": 76,
+      "amenityScore": 60,
+      "crowdScore": 5,
+      "advisoryKo": "외교부 스페인 전역 1단계(여행유의, 2026-12 기준)",
+      "advisoryEn": "Korea MOFA: Spain level 1 (travel with caution, as of Dec 2026)",
+      "noteKo": "유럽 본토 최남단. 강풍(레반테)이 잦아 삼각대·모자·돛 주의. 2026-08 보도에서 숙소 매진과 가격 급등이 컸던 곳.",
+      "noteEn": "Southernmost mainland Europe. Strong levante winds: mind tripods, hats and tents. August 2026 reports showed sold-out rooms and steep prices.",
+      "regionKo": "스페인 남부, 해협 연안",
+      "regionEn": "Southern Spain, Strait coast"
+    },
+    {
+      "id": "vejer",
+      "nameKo": "베헤르 데 라 프론테라",
+      "nameEn": "Vejer de la Frontera",
+      "countryId": "es",
+      "lat": 36.252,
+      "lon": -5.967,
+      "inPath": true,
+      "totalitySec": 246,
+      "obscurationPct": 100.0,
+      "timeLocal": "10:45",
+      "timeKind": "start",
+      "utcOffset": 2,
+      "tzKo": "CEST (UTC+2)",
+      "tzEn": "CEST (UTC+2)",
+      "sunAlt": 38,
+      "cloudPct": 19,
+      "tempC": 29.7,
+      "airportCode": "XRY·SVQ·AGP",
+      "airportKo": "헤레스 XRY",
+      "airportEn": "Jerez XRY",
+      "transferKo": "XRY 약 70 km 약 1시간 · SVQ 약 150 km 약 1.5~2시간 · AGP 약 180 km 약 2시간 (도로 거리 추정)",
+      "transferEn": "XRY about 70 km, 1 h; SVQ about 150 km, 1.5-2 h; AGP about 180 km, 2 h (estimated road)",
+      "accessScore": 76,
+      "amenityScore": 65,
+      "crowdScore": 5,
+      "advisoryKo": "외교부 스페인 전역 1단계(여행유의, 2026-12 기준)",
+      "advisoryEn": "Korea MOFA: Spain level 1 (travel with caution, as of Dec 2026)",
+      "noteKo": "흰 언덕 마을. 해안보다 바람이 덜하고 시야가 트임. 인근 숙소 가격 급등 보도(2026-08) 있음.",
+      "noteEn": "White hill town with open views and less wind than the coast. Nearby rooms were reported at steep prices in August 2026.",
+      "regionKo": "스페인 안달루시아 언덕 마을",
+      "regionEn": "Andalusia hill town"
+    },
+    {
+      "id": "cadiz",
+      "nameKo": "카디스",
+      "nameEn": "Cádiz",
+      "countryId": "es",
+      "lat": 36.527,
+      "lon": -6.289,
+      "inPath": true,
+      "totalitySec": 174,
+      "obscurationPct": 100.0,
+      "timeLocal": "10:45",
+      "timeKind": "start",
+      "utcOffset": 2,
+      "tzKo": "CEST (UTC+2)",
+      "tzEn": "CEST (UTC+2)",
+      "sunAlt": 37,
+      "cloudPct": 26,
+      "tempC": 27.9,
+      "airportCode": "XRY·SVQ",
+      "airportKo": "헤레스 XRY",
+      "airportEn": "Jerez XRY",
+      "transferKo": "XRY 약 35 km 약 35~45분(공항역에서 카디스 직결 기차) · SVQ 약 125 km 약 1.5시간",
+      "transferEn": "XRY about 35 km, 35-45 min (direct train from the airport station); SVQ about 125 km, 1.5 h",
+      "accessScore": 86,
+      "amenityScore": 95,
+      "crowdScore": 5,
+      "advisoryKo": "외교부 스페인 전역 1단계(여행유의, 2026-12 기준)",
+      "advisoryEn": "Korea MOFA: Spain level 1 (travel with caution, as of Dec 2026)",
+      "noteKo": "경로 북쪽 가장자리(약 24 km 안쪽). 시내라도 정확한 지점 확인 필수, 남쪽으로 조금만 가면 개기시간이 늘어남. 기차·공항·숙소 인프라가 좋음.",
+      "noteEn": "Near the northern edge (about 24 km inside). Check your exact spot; going a little south adds seconds. Good rail, airport and hotel infrastructure.",
+      "regionKo": "스페인 남서부 대서양 연안",
+      "regionEn": "South-west Spain, Atlantic coast"
+    },
+    {
+      "id": "estepona",
+      "nameKo": "에스테포나",
+      "nameEn": "Estepona",
+      "countryId": "es",
+      "lat": 36.426,
+      "lon": -5.147,
+      "inPath": true,
+      "totalitySec": 217,
+      "obscurationPct": 100.0,
+      "timeLocal": "10:46",
+      "timeKind": "start",
+      "utcOffset": 2,
+      "tzKo": "CEST (UTC+2)",
+      "tzEn": "CEST (UTC+2)",
+      "sunAlt": 39,
+      "cloudPct": 19,
+      "tempC": 30.0,
+      "airportCode": "AGP·GIB",
+      "airportKo": "말라가 AGP",
+      "airportEn": "Málaga AGP",
+      "transferKo": "AGP 약 80 km 약 55분~1시간 · GIB 약 45 km 약 45분 (도로 거리 추정)",
+      "transferEn": "AGP about 80 km, 55-60 min; GIB about 45 km, 45 min (estimated road)",
+      "accessScore": 88,
+      "amenityScore": 92,
+      "crowdScore": 4,
+      "advisoryKo": "외교부 스페인 전역 1단계(여행유의, 2026-12 기준)",
+      "advisoryEn": "Korea MOFA: Spain level 1 (travel with caution, as of Dec 2026)",
+      "noteKo": "코스타 델 솔 해변 도시. 해가 동쪽이라 시에라 베르메하 능선과 건물을 피해야 함. 리조트·레스토랑 인프라가 좋음.",
+      "noteEn": "Costa del Sol beach town. The Sun is in the east, so keep the Sierra Bermeja ridge and buildings out of view. Strong resort and dining infrastructure.",
+      "regionKo": "코스타 델 솔",
+      "regionEn": "Costa del Sol"
+    },
+    {
+      "id": "malaga",
+      "nameKo": "말라가",
+      "nameEn": "Málaga",
+      "countryId": "es",
+      "lat": 36.721,
+      "lon": -4.421,
+      "inPath": true,
+      "totalitySec": 110,
+      "obscurationPct": 100.0,
+      "timeLocal": "10:48",
+      "timeKind": "start",
+      "utcOffset": 2,
+      "tzKo": "CEST (UTC+2)",
+      "tzEn": "CEST (UTC+2)",
+      "sunAlt": 39,
+      "cloudPct": 22,
+      "tempC": 31.5,
+      "airportCode": "AGP",
+      "airportKo": "말라가 AGP",
+      "airportEn": "Málaga AGP",
+      "transferKo": "AGP 약 8~17 km 15~30분 · 마리아 잠브라노 AVE역",
+      "transferEn": "AGP about 8-17 km, 15-30 min; Maria Zambrano AVE station",
+      "accessScore": 96,
+      "amenityScore": 98,
+      "crowdScore": 4,
+      "advisoryKo": "외교부 스페인 전역 1단계(여행유의, 2026-12 기준)",
+      "advisoryEn": "Korea MOFA: Spain level 1 (travel with caution, as of Dec 2026)",
+      "noteKo": "경로 북쪽 끝자락: 시내는 약 1분 50초, 몇 km만 북쪽으로 가면 경로 밖. 서쪽 해안(토레몰리노스·푸엔히롤라)이 더 깊음.",
+      "noteEn": "Just inside the northern edge: about 1m 50s in the centre, and a few km north leaves the path. The coast to the west (Torremolinos, Fuengirola) is deeper in.",
+      "regionKo": "코스타 델 솔 중심 도시",
+      "regionEn": "Costa del Sol city"
+    },
+    {
+      "id": "gibraltar",
+      "nameKo": "지브롤터",
+      "nameEn": "Gibraltar",
+      "countryId": "gi",
+      "lat": 36.14,
+      "lon": -5.353,
+      "inPath": true,
+      "totalitySec": 267,
+      "obscurationPct": 100.0,
+      "timeLocal": "10:45",
+      "timeKind": "start",
+      "utcOffset": 2,
+      "tzKo": "CEST (UTC+2)",
+      "tzEn": "CEST (UTC+2)",
+      "sunAlt": 38,
+      "cloudPct": 19,
+      "tempC": 28.4,
+      "airportCode": "GIB",
+      "airportKo": "지브롤터 GIB (시내 공항)",
+      "airportEn": "Gibraltar GIB (airport in town)",
+      "transferKo": "공항이 시내 안 · 스페인 국경을 도보/차량으로 통과(대기 가능) · 숙소 규모가 작음",
+      "transferEn": "Airport in town; cross the Spanish border on foot or by car (queues possible); limited beds",
+      "accessScore": 84,
+      "amenityScore": 85,
+      "crowdScore": 4,
+      "advisoryKo": "외교부 스페인 전역 1단계(여행유의) · 영국령 지브롤터는 별도 입국 심사",
+      "advisoryEn": "Korea MOFA: Spain level 1; Gibraltar is a British territory with its own border checks",
+      "noteKo": "록 동쪽(카탈란 베이·에우로파 포인트·어퍼 록)에서 동쪽 시야 확보. 바위가 해를 가릴 수 있음.",
+      "noteEn": "Get an open eastern view (Catalan Bay, Europa Point, Upper Rock). The Rock itself can block the Sun from west-side streets.",
+      "regionKo": "영국령 반도",
+      "regionEn": "British overseas territory"
+    },
+    {
+      "id": "tangier",
+      "nameKo": "탕허르",
+      "nameEn": "Tangier",
+      "countryId": "ma",
+      "lat": 35.759,
+      "lon": -5.834,
+      "inPath": true,
+      "totalitySec": 291,
+      "obscurationPct": 100.0,
+      "timeLocal": "08:44",
+      "timeKind": "start",
+      "utcOffset": 0,
+      "tzKo": "GMT (UTC+0)",
+      "tzEn": "GMT (UTC+0)",
+      "sunAlt": 38,
+      "cloudPct": 22,
+      "tempC": 28.6,
+      "airportCode": "TNG",
+      "airportKo": "탕허르 TNG",
+      "airportEn": "Tangier TNG",
+      "transferKo": "TNG 약 15 km 20~25분 · 알보라크 고속열차(라바트·카사블랑카) · 타리파에서 페리 약 1시간",
+      "transferEn": "TNG about 15 km, 20-25 min; Al Boraq high-speed train; ferry from Tarifa about 1 h",
+      "accessScore": 80,
+      "amenityScore": 80,
+      "crowdScore": 3,
+      "advisoryKo": "외교부 0404.go.kr 최신 확인: 모로코 대부분 1단계(여행유의), 서사하라·알제리 접경은 상향",
+      "advisoryEn": "Check Korea MOFA (0404.go.kr): most of Morocco is level 1; Western Sahara and Algeria border zones are higher",
+      "noteKo": "중심선이 탕허르 남쪽 약 7 km 통과: 4분 51초. 모로코는 2026-09-20부터 연중 GMT(UTC+0)라 현지 개기 시작은 08:44, 스페인보다 2시간 느린 시계.",
+      "noteEn": "Centre line passes about 7 km south of Tangier: 4m 51s. Morocco has kept GMT (UTC+0) all year since 20 Sep 2026, so local totality starts 08:44, two hours behind Spain's clock.",
+      "regionKo": "모로코 북부 해협 연안",
+      "regionEn": "Northern Morocco, Strait coast"
+    },
+    {
+      "id": "chefchaouen",
+      "nameKo": "셰프샤우엔",
+      "nameEn": "Chefchaouen",
+      "countryId": "ma",
+      "lat": 35.169,
+      "lon": -5.269,
+      "inPath": true,
+      "totalitySec": 253,
+      "obscurationPct": 100.0,
+      "timeLocal": "08:45",
+      "timeKind": "start",
+      "utcOffset": 0,
+      "tzKo": "GMT (UTC+0)",
+      "tzEn": "GMT (UTC+0)",
+      "sunAlt": 39,
+      "cloudPct": 22,
+      "tempC": 30.0,
+      "airportCode": "TNG·TTU",
+      "airportKo": "탕허르 TNG",
+      "airportEn": "Tangier TNG",
+      "transferKo": "TNG 약 130 km 약 2시간 · 테투안 TTU 약 50 km 약 1시간(추정) · 산악 도로",
+      "transferEn": "TNG about 130 km, 2 h; Tetouan TTU about 50 km, 1 h (estimated); mountain roads",
+      "accessScore": 64,
+      "amenityScore": 55,
+      "crowdScore": 2,
+      "advisoryKo": "외교부 0404.go.kr 최신 확인: 모로코 대부분 1단계(여행유의)",
+      "advisoryEn": "Check Korea MOFA (0404.go.kr): most of Morocco is level 1",
+      "noteKo": "리프 산맥의 파란 도시. 경로 안쪽이지만 탕허르보다 38초 짧고 산악 구름 가능성이 조금 더 큼.",
+      "noteEn": "Blue city in the Rif mountains. Well inside the path, but 38 s shorter than Tangier with a slightly higher mountain-cloud risk.",
+      "regionKo": "모로코 리프 산맥",
+      "regionEn": "Moroccan Rif mountains"
+    },
+    {
+      "id": "sfax",
+      "nameKo": "스팍스",
+      "nameEn": "Sfax",
+      "countryId": "tn",
+      "lat": 34.74,
+      "lon": 10.76,
+      "inPath": true,
+      "totalitySec": 339,
+      "obscurationPct": 100.0,
+      "timeLocal": "10:08",
+      "timeKind": "start",
+      "utcOffset": 1,
+      "tzKo": "CET (UTC+1)",
+      "tzEn": "CET (UTC+1)",
+      "sunAlt": 56,
+      "cloudPct": 20,
+      "tempC": 33.4,
+      "airportCode": "SFA",
+      "airportKo": "스팍스 SFA",
+      "airportEn": "Sfax SFA",
+      "transferKo": "SFA 약 7 km 10분 · DJE 96 km 약 1.5시간 · MIR 113 km 약 2시간 · 튀니스에서 기차 3~4시간",
+      "transferEn": "SFA about 7 km, 10 min; DJE 96 km, 1.5 h; MIR 113 km, 2 h; train from Tunis 3-4 h",
+      "accessScore": 62,
+      "amenityScore": 65,
+      "crowdScore": 2,
+      "advisoryKo": "외교부 0404.go.kr 최신 확인: 스팍스·제르바 등 동부 해안은 통상 1단계(여행유의), 내륙·접경·남부 사막은 상향",
+      "advisoryEn": "Check Korea MOFA (0404.go.kr): Sfax and Djerba on the east coast are usually level 1; inland, border and southern desert zones are higher",
+      "noteKo": "튀니지 최장급 개기식(5분 39초). 스페인보다 1시간 빠른 시계. 스페인 대비 숙소·물가 부담이 낮음.",
+      "noteEn": "Among Tunisia's longest (5m 39s). One hour behind Spain's clock. Lower hotel and living costs than Spain.",
+      "regionKo": "튀니지 동부 해안",
+      "regionEn": "Eastern Tunisia coast"
+    },
+    {
+      "id": "djerba",
+      "nameKo": "제르바 (후움트 수크)",
+      "nameEn": "Djerba (Houmt Souk)",
+      "countryId": "tn",
+      "lat": 33.875,
+      "lon": 10.857,
+      "inPath": true,
+      "totalitySec": 281,
+      "obscurationPct": 100.0,
+      "timeLocal": "10:09",
+      "timeKind": "start",
+      "utcOffset": 1,
+      "tzKo": "CET (UTC+1)",
+      "tzEn": "CET (UTC+1)",
+      "sunAlt": 57,
+      "cloudPct": 14,
+      "tempC": 33.5,
+      "airportCode": "DJE",
+      "airportKo": "제르바 DJE",
+      "airportEn": "Djerba DJE",
+      "transferKo": "DJE 약 9~10 km 15~20분(후움트 수크) · 리조트 지역 20~28 km 25~35분",
+      "transferEn": "DJE about 9-10 km, 15-20 min (Houmt Souk); resort belt 20-28 km, 25-35 min",
+      "accessScore": 72,
+      "amenityScore": 85,
+      "crowdScore": 3,
+      "advisoryKo": "외교부 0404.go.kr 최신 확인: 스팍스·제르바 등 동부 해안은 통상 1단계(여행유의), 남부 사막·접경은 상향",
+      "advisoryEn": "Check Korea MOFA (0404.go.kr): Sfax and Djerba on the east coast are usually level 1; southern desert and border zones are higher",
+      "noteKo": "리조트 섬. 공항이 가깝고 가족 여행 인프라가 좋음. 8월 평균 구름 14%로 이집트 다음으로 맑음.",
+      "noteEn": "Resort island. Close airport and family-friendly infrastructure. August cloud averages 14%, among the clearest after Egypt.",
+      "regionKo": "튀니지 남동부 리조트 섬",
+      "regionEn": "Tunisian resort island"
+    },
+    {
+      "id": "siwa",
+      "nameKo": "시와 오아시스",
+      "nameEn": "Siwa Oasis",
+      "countryId": "eg",
+      "lat": 29.203,
+      "lon": 25.52,
+      "inPath": true,
+      "totalitySec": 331,
+      "obscurationPct": 100.0,
+      "timeLocal": "12:42",
+      "timeKind": "start",
+      "utcOffset": 3,
+      "tzKo": "EEST (UTC+3)",
+      "tzEn": "EEST (UTC+3)",
+      "sunAlt": 76,
+      "cloudPct": 10,
+      "tempC": 37.0,
+      "airportCode": "MUH·ALY·CAI",
+      "airportKo": "마르사 마트루 MUH (계절편)",
+      "airportEn": "Marsa Matruh MUH (seasonal)",
+      "transferKo": "상업 항공편 없음(SEW): MUH 약 300 km 약 4시간 · ALY 약 600 km 약 7.5시간 · CAI 약 750 km 약 9시간",
+      "transferEn": "No scheduled flights (SEW): MUH about 300 km, 4 h; ALY about 600 km, 7.5 h; CAI about 750 km, 9 h",
+      "accessScore": 28,
+      "amenityScore": 25,
+      "crowdScore": 2,
+      "advisoryKo": "외교부 0404.go.kr 최신 확인: 이집트는 지역별 단계가 다름(시나이·리비아 국경 30 km 이내 등은 상향)",
+      "advisoryEn": "Check Korea MOFA (0404.go.kr): Egypt advisory varies by region (Sinai and within 30 km of the Libya border are higher)",
+      "noteKo": "서부 사막 오아시스, 이집트에서 가장 먼저 개기(12:42, 태양 고도 76°). 맑음 최상급이나 사막 도로·더위·먼지와 숙소 부족 주의. 전날 도착 필수.",
+      "noteEn": "Western Desert oasis, Egypt's earliest totality (12:42, Sun 76 up). Excellent clear-sky record, but long desert roads, heat, dust and few beds: arrive the day before.",
+      "regionKo": "이집트 서부 사막",
+      "regionEn": "Western Desert, Egypt"
+    },
+    {
+      "id": "sohag",
+      "nameKo": "소하그",
+      "nameEn": "Sohag",
+      "countryId": "eg",
+      "lat": 26.557,
+      "lon": 31.694,
+      "inPath": true,
+      "totalitySec": 382,
+      "obscurationPct": 100.0,
+      "timeLocal": "12:58",
+      "timeKind": "start",
+      "utcOffset": 3,
+      "tzKo": "EEST (UTC+3)",
+      "tzEn": "EEST (UTC+3)",
+      "sunAlt": 81,
+      "cloudPct": 7,
+      "tempC": 37.8,
+      "airportCode": "HMB·LXR",
+      "airportKo": "소하그 HMB",
+      "airportEn": "Sohag HMB",
+      "transferKo": "HMB 약 24 km 약 40분(카이로-소하그 주 1~2편 수준) · LXR 약 205 km 약 2.5시간 · HRG 약 4시간 20분",
+      "transferEn": "HMB about 24 km, 40 min (Cairo-Sohag roughly 1-2 flights a week); LXR about 205 km, 2.5 h; HRG about 4 h 20 min",
+      "accessScore": 38,
+      "amenityScore": 30,
+      "crowdScore": 1,
+      "advisoryKo": "외교부 0404.go.kr 최신 확인: 이집트는 지역별 단계가 다름(시나이·리비아 국경 등 상향)",
+      "advisoryEn": "Check Korea MOFA (0404.go.kr): Egypt advisory varies by region (Sinai, Libya border zones are higher)",
+      "noteKo": "이번 세기 최장급 6분 22초. NASA 최대 지속점(6m 23s)이 소하그 인근 26.8N 31.1E. 나일 계곡 현지 도시라 관광 인프라가 적음.",
+      "noteEn": "Among the longest of the century (6m 22s). NASA's greatest-duration point (6m 23s) sits near Sohag at 26.8N 31.1E. A working Nile-valley city with little tourist infrastructure.",
+      "regionKo": "이집트 나일 계곡",
+      "regionEn": "Nile valley, Egypt"
+    },
+    {
+      "id": "luxor",
+      "nameKo": "룩소르",
+      "nameEn": "Luxor",
+      "countryId": "eg",
+      "lat": 25.687,
+      "lon": 32.64,
+      "inPath": true,
+      "totalitySec": 381,
+      "obscurationPct": 100.0,
+      "timeLocal": "13:02",
+      "timeKind": "start",
+      "utcOffset": 3,
+      "tzKo": "EEST (UTC+3)",
+      "tzEn": "EEST (UTC+3)",
+      "sunAlt": 82,
+      "cloudPct": 9,
+      "tempC": 41.2,
+      "airportCode": "LXR",
+      "airportKo": "룩소르 LXR",
+      "airportEn": "Luxor LXR",
+      "transferKo": "LXR 약 7~8 km 15~20분(택시) · 카이로발 국내선 약 1시간 · 카이로발 야간열차 약 10시간",
+      "transferEn": "LXR about 7-8 km, 15-20 min (taxi only); Cairo domestic flight about 1 h; Cairo sleeper train about 10 h",
+      "accessScore": 74,
+      "amenityScore": 80,
+      "crowdScore": 3,
+      "advisoryKo": "외교부 0404.go.kr 최신 확인: 이집트는 지역별 단계가 다름(시나이·리비아 국경 등 상향)",
+      "advisoryEn": "Check Korea MOFA (0404.go.kr): Egypt advisory varies by region (Sinai, Libya border zones are higher)",
+      "noteKo": "고대 유적·나일강·호텔을 갖춘 최고의 장거리 개기식 거점. 8월 평균 최고 41.2°C, 태양 고도 82°의 정오 더위가 관건.",
+      "noteEn": "The best long-haul base with ruins, the Nile and hotels. The catch is midday heat: August average high 41.2 C and the Sun 82 up.",
+      "regionKo": "이집트 나일 계곡 유적 도시",
+      "regionEn": "Nile valley, Egypt"
+    },
+    {
+      "id": "seville",
+      "nameKo": "세비야",
+      "nameEn": "Seville",
+      "countryId": "es",
+      "lat": 37.389,
+      "lon": -5.985,
+      "inPath": false,
+      "totalitySec": 0,
+      "obscurationPct": 98.4,
+      "timeLocal": "10:47",
+      "timeKind": "max",
+      "utcOffset": 2,
+      "tzKo": "CEST (UTC+2)",
+      "tzEn": "CEST (UTC+2)",
+      "sunAlt": 38,
+      "cloudPct": null,
+      "tempC": 36.2,
+      "airportCode": "SVQ",
+      "airportKo": "세비야 SVQ",
+      "airportEn": "Seville SVQ",
+      "transferKo": "SVQ 약 10 km 20분 · 마드리드발 AVE 약 2.5시간",
+      "transferEn": "SVQ about 10 km, 20 min; AVE from Madrid about 2.5 h",
+      "accessScore": 90,
+      "amenityScore": 95,
+      "crowdScore": 4,
+      "advisoryKo": "외교부 스페인 전역 1단계(여행유의, 2026-12 기준)",
+      "advisoryEn": "Korea MOFA: Spain level 1 (travel with caution, as of Dec 2026)",
+      "noteKo": "안달루시아 중심 도시지만 경로 밖. 98.4%는 부분일식이며 개기식이 아닙니다.",
+      "noteEn": "Andalusia's big city, but outside the path. 98.4% is a partial eclipse, not totality.",
+      "trap": {
+        "reasonKo": "부분일식 98.4% - 개기식이 아닙니다",
+        "reasonEn": "Partial eclipse 98.4% - not totality",
+        "detailKo": "중심선에서 약 189 km, 경로 북쪽 경계 밖. 98%도 개기식과는 전혀 다릅니다: 코로나·별·완전한 어둠이 없고 보호안경을 벗을 수 없습니다.",
+        "detailEn": "About 189 km from the centre line, outside the northern edge. 98% is not totality: no corona, no stars, no darkness, and glasses stay on.",
+        "distanceKm": 189,
+        "nearestKo": "가까운 실제 개기지: 베헤르(4m06s)·타리파(4m39s) 남쪽으로 약 1.5~2시간",
+        "nearestEn": "Nearest real totality: Vejer 4m06s or Tarifa 4m39s, about 1.5-2 h south by road"
+      },
+      "regionKo": "스페인 안달루시아, 경로 밖",
+      "regionEn": "Andalusia, Spain, outside path"
+    },
+    {
+      "id": "giza",
+      "nameKo": "기자 피라미드",
+      "nameEn": "Giza Pyramids",
+      "countryId": "eg",
+      "lat": 29.979,
+      "lon": 31.134,
+      "inPath": false,
+      "totalitySec": 0,
+      "obscurationPct": 95.2,
+      "timeLocal": "12:55",
+      "timeKind": "max",
+      "utcOffset": 3,
+      "tzKo": "EEST (UTC+3)",
+      "tzEn": "EEST (UTC+3)",
+      "sunAlt": 78,
+      "cloudPct": null,
+      "tempC": 34.9,
+      "airportCode": "CAI",
+      "airportKo": "카이로 CAI",
+      "airportEn": "Cairo CAI",
+      "transferKo": "CAI 약 30 km · 카이로 시내에서 차량 약 30~45분",
+      "transferEn": "CAI about 30 km; 30-45 min by car from central Cairo",
+      "accessScore": 80,
+      "amenityScore": 90,
+      "crowdScore": 3,
+      "advisoryKo": "외교부 0404.go.kr 최신 확인: 이집트는 지역별 단계가 다름(시나이·리비아 국경 등 상향)",
+      "advisoryEn": "Check Korea MOFA (0404.go.kr): Egypt advisory varies by region (Sinai, Libya border zones are higher)",
+      "noteKo": "기자 피라미드는 경로 밖입니다. 피라미드 위 '검은 태양'은 이 일식에서 찍을 수 없습니다.",
+      "noteEn": "The Giza plateau is outside the path. There is no 'black Sun over the pyramids' photo to be taken at this eclipse.",
+      "trap": {
+        "reasonKo": "부분일식 95.2% - 개기식이 아닙니다",
+        "reasonEn": "Partial eclipse 95.2% - not totality",
+        "detailKo": "중심선에서 약 292 km, 경로 북쪽 경계 약 164~175 km 밖. 낮이 어두워지지 않고 코로나도 보이지 않습니다.",
+        "detailEn": "About 292 km from the centre line, roughly 164-175 km outside the northern limit. The day never goes dark and there is no corona.",
+        "distanceKm": 292,
+        "nearestKo": "대안: 소하그(6m22s)·룩소르(6m21s)로 이동(국내선 약 1시간 또는 카이로발 야간열차 약 10시간)",
+        "nearestEn": "Instead: go to Sohag 6m22s or Luxor 6m21s (about 1 h by domestic flight, or a 10 h sleeper train from Cairo)"
+      },
+      "regionKo": "이집트 카이로 서남, 경로 밖",
+      "regionEn": "Giza, Egypt, outside path"
+    },
+    {
+      "id": "aswan",
+      "nameKo": "아스완",
+      "nameEn": "Aswan",
+      "countryId": "eg",
+      "lat": 24.089,
+      "lon": 32.9,
+      "inPath": false,
+      "totalitySec": 0,
+      "obscurationPct": 99.8,
+      "timeLocal": "13:08",
+      "timeKind": "max",
+      "utcOffset": 3,
+      "tzKo": "EEST (UTC+3)",
+      "tzEn": "EEST (UTC+3)",
+      "sunAlt": 83,
+      "cloudPct": 12,
+      "tempC": 41.9,
+      "airportCode": "ASW",
+      "airportKo": "아스완 ASW",
+      "airportEn": "Aswan ASW",
+      "transferKo": "ASW 공항 · 시내 차량 약 20~30분",
+      "transferEn": "ASW airport; 20-30 min by car from town",
+      "accessScore": 70,
+      "amenityScore": 75,
+      "crowdScore": 2,
+      "advisoryKo": "외교부 0404.go.kr 최신 확인: 이집트는 지역별 단계가 다름(시나이·리비아 국경 등 상향)",
+      "advisoryEn": "Check Korea MOFA (0404.go.kr): Egypt advisory varies by region (Sinai, Libya border zones are higher)",
+      "noteKo": "경로 남쪽 경계에서 약 13~15 km 밖: 99.8%지만 개기식이 아닙니다. 북쪽 15 km만 가면 개기식이 시작됩니다.",
+      "noteEn": "About 13-15 km outside the southern limit: 99.8% but not totality. Just 15 km north enters the path.",
+      "trap": {
+        "reasonKo": "부분일식 99.8% - 개기식이 아닙니다",
+        "reasonEn": "Partial eclipse 99.8% - not totality",
+        "detailKo": "중심선에서 약 142 km, 경로 남쪽 경계에서 약 13~15 km 밖. 태양이 0.2% 남아 코로나·별·어둠이 없고 보호안경을 계속 써야 합니다.",
+        "detailEn": "About 142 km from the centre line and 13-15 km outside the southern limit. The last 0.2% keeps the corona, stars and darkness away, and glasses stay on.",
+        "distanceKm": 14,
+        "nearestKo": "대안: 북쪽 룩소르(6m21s)·에드푸(5m33s)·콤옴보(3m43s)로 이동",
+        "nearestEn": "Instead: go north to Luxor 6m21s, Edfu 5m33s or Kom Ombo 3m43s"
+      },
+      "regionKo": "이집트 나일 남부, 경로 밖",
+      "regionEn": "Southern Nile, Egypt, outside path"
+    }
+  ]
+}</script>
+<script>
+(function () {
+  'use strict';
+
+  var DATA = JSON.parse(document.getElementById('eclipse-data').textContent);
+  var SC = DATA.scoring;
+  var META = DATA.meta;
+  var LOCS = DATA.locations;
+  var byId = {};
+  var countryById = {};
+  var i;
+  for (i = 0; i < LOCS.length; i++) { byId[LOCS[i].id] = LOCS[i]; }
+  for (i = 0; i < DATA.countries.length; i++) { countryById[DATA.countries[i].id] = DATA.countries[i]; }
+
+  var CHECK_KEY = 'eclipse2027-checklist-v1';
+  var DEFAULTS = { priority: 'longest', heat: 3, family: false, budget: 'any', sortKey: 'total', sortDir: 'desc', lang: 'ko', trap: '', focus: 'sohag' };
+  var state = { priority: DEFAULTS.priority, heat: DEFAULTS.heat, family: DEFAULTS.family, budget: DEFAULTS.budget, sortKey: DEFAULTS.sortKey, sortDir: DEFAULTS.sortDir, lang: DEFAULTS.lang, trap: DEFAULTS.trap, focus: DEFAULTS.focus };
+
+  var PRESETS = {
+    familyCool: { priority: 'cool', heat: 1, family: true, budget: 'any' },
+    maxTotality: { priority: 'longest', heat: 5, family: false, budget: 'any' },
+    clearSky: { priority: 'clear', heat: 5, family: false, budget: 'any' },
+    valueTrip: { priority: 'access', heat: 3, family: false, budget: 'low' }
+  };
+
+  function L(ko, en) { return state.lang === 'en' ? en : ko; }
+  function $(id) { return document.getElementById(id); }
+  function clamp(v, lo, hi) { return Math.max(lo, Math.min(hi, v)); }
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      if (c === '&') { return '&amp;'; }
+      if (c === '<') { return '&lt;'; }
+      if (c === '>') { return '&gt;'; }
+      if (c === '"') { return '&quot;'; }
+      return '&#39;';
+    });
+  }
+  function pad2(n) { return n < 10 ? '0' + n : String(n); }
+  function fullDur(sec) {
+    var m = Math.floor(sec / 60);
+    var s = sec % 60;
+    if (state.lang === 'en') { return m + 'm ' + pad2(s) + 's'; }
+    return m + '분 ' + pad2(s) + '초';
+  }
+  function shortDur(sec) {
+    var m = Math.floor(sec / 60);
+    var s = sec % 60;
+    return m + 'm' + pad2(s) + 's';
+  }
+  function tzShort(loc) { return String(loc.tzKo).split(' ')[0]; }
+  function locName(loc) { return state.lang === 'en' ? loc.nameEn : loc.nameKo; }
+  function countryName(c) { return state.lang === 'en' ? c.nameEn : c.nameKo; }
+  function utcMinutes(loc) {
+    var parts = loc.timeLocal.split(':');
+    return parseInt(parts[0], 10) * 60 + parseInt(parts[1], 10) - loc.utcOffset * 60;
+  }
+
+  /* ---------- scoring ---------- */
+  function components(loc) {
+    return {
+      T: clamp(loc.totalitySec / SC.maxTotalitySec * 100, 0, 100),
+      C: loc.cloudPct === null ? 0 : clamp(((100 - loc.cloudPct) - SC.clearBaseCloud) / SC.clearRangeCloud * 100, 0, 100),
+      K: clamp((SC.tempMaxC - loc.tempC) / (SC.tempMaxC - SC.tempMinC) * 100, 0, 100),
+      A: loc.accessScore,
+      F: loc.amenityScore,
+      V: clamp(100 - (loc.crowdScore - 1) * 25, 0, 100)
+    };
+  }
+  function weightsFor(priority, family, budget) {
+    var w = {};
+    var k;
+    var base = SC.baseWeights[priority];
+    var keys = Object.keys(base);
+    for (k = 0; k < keys.length; k++) { w[keys[k]] = base[keys[k]]; }
+    if (family) {
+      var mf = SC.modifiers.family;
+      var fk = Object.keys(mf);
+      for (k = 0; k < fk.length; k++) { w[fk[k]] = (w[fk[k]] || 0) + mf[fk[k]]; }
+    }
+    if (budget === 'low') {
+      var ml = SC.modifiers.crowdLow;
+      var lk = Object.keys(ml);
+      for (k = 0; k < lk.length; k++) { w[lk[k]] = (w[lk[k]] || 0) + ml[lk[k]]; }
+    }
+    if (budget === 'comfort') {
+      var mc = SC.modifiers.comfort;
+      var ck = Object.keys(mc);
+      for (k = 0; k < ck.length; k++) { w[ck[k]] = (w[ck[k]] || 0) + mc[ck[k]]; }
+    }
+    var sum = 0;
+    var wk = Object.keys(w);
+    for (k = 0; k < wk.length; k++) { sum += w[wk[k]]; }
+    var out = {};
+    for (k = 0; k < wk.length; k++) { out[wk[k]] = w[wk[k]] / sum; }
+    return out;
+  }
+  function scoreLoc(loc, st) {
+    var comp = components(loc);
+    var w = weightsFor(st.priority, st.family, st.budget);
+    var keys = Object.keys(w);
+    var base = 0;
+    var parts = {};
+    var k;
+    for (k = 0; k < keys.length; k++) {
+      parts[keys[k]] = w[keys[k]] * comp[keys[k]];
+      base += parts[keys[k]];
+    }
+    var sens = (SC.heatMaxTol - st.heat) / 4;
+    var pen = sens * Math.max(0, loc.tempC - SC.heatThresholdC) * SC.heatPerDegree;
+    if (st.family) { pen *= SC.heatFamilyScale; }
+    return { total: base - pen, base: base, penalty: pen, comp: comp, weights: w, parts: parts };
+  }
+  function rankLocations(st) {
+    var rows = [];
+    var j;
+    for (j = 0; j < LOCS.length; j++) {
+      if (LOCS[j].inPath) {
+        var s = scoreLoc(LOCS[j], st);
+        rows.push({ loc: LOCS[j], total: s.total, base: s.base, penalty: s.penalty, comp: s.comp, weights: s.weights, parts: s.parts });
+      }
+    }
+    rows.sort(function (a, b) {
+      if (b.total !== a.total) { return b.total - a.total; }
+      if (b.loc.totalitySec !== a.loc.totalitySec) { return b.loc.totalitySec - a.loc.totalitySec; }
+      return a.loc.id < b.loc.id ? -1 : 1;
+    });
+    return rows;
+  }
+
+  /* ---------- language ---------- */
+  function applyLang() {
+    var html = document.documentElement;
+    html.setAttribute('data-lang', state.lang);
+    html.setAttribute('lang', state.lang);
+    document.title = state.lang === 'en' ? 'Aug 2, 2027 Total Solar Eclipse Decision Planner' : '2027 개기일식 의사결정 플래너 | 어디서 볼까?';
+    var btn = $('langToggle');
+    btn.textContent = state.lang === 'ko' ? 'English' : '한국어';
+    btn.setAttribute('aria-label', state.lang === 'ko' ? 'Switch to English' : '한국어로 전환');
+    var sel = $('trapSelect');
+    var opts = sel.options;
+    for (var k = 0; k < opts.length; k++) {
+      var o = opts[k];
+      o.textContent = state.lang === 'en' ? o.getAttribute('data-en') : o.getAttribute('data-ko');
+    }
+  }
+
+  /* ---------- hash sharing ---------- */
+  function writeHash() {
+    var params = new URLSearchParams();
+    params.set('p', state.priority);
+    params.set('h', String(state.heat));
+    params.set('f', state.family ? '1' : '0');
+    params.set('b', state.budget);
+    params.set('s', state.sortKey);
+    params.set('d', state.sortDir);
+    params.set('lang', state.lang);
+    if (state.trap) { params.set('t', state.trap); }
+    if (state.focus) { params.set('c', state.focus); }
+    try { window.history.replaceState(null, '', '#' + params.toString()); } catch (e) { /* ignore */ }
+  }
+  function readHash() {
+    var raw = window.location.hash.replace(/^#/, '');
+    if (!raw) { return; }
+    var params = new URLSearchParams(raw);
+    var v;
+    v = params.get('p');
+    if (v === 'longest' || v === 'clear' || v === 'cool' || v === 'access') { state.priority = v; }
+    v = parseInt(params.get('h'), 10);
+    if (v >= 1 && v <= 5) { state.heat = v; }
+    v = params.get('f');
+    if (v === '1' || v === '0') { state.family = (v === '1'); }
+    v = params.get('b');
+    if (v === 'any' || v === 'low' || v === 'comfort') { state.budget = v; }
+    v = params.get('s');
+    if (v && ['total', 'name', 'time', 'sun', 'cloud', 'temp'].indexOf(v) >= 0) { state.sortKey = v; }
+    v = params.get('d');
+    if (v === 'asc' || v === 'desc') { state.sortDir = v; }
+    v = params.get('lang');
+    if (v === 'ko' || v === 'en') { state.lang = v; }
+    v = params.get('t');
+    if (v && byId[v] && !byId[v].inPath) { state.trap = v; }
+    v = params.get('c');
+    if (v && byId[v]) { state.focus = v; }
+  }
+
+  /* ---------- controls ---------- */
+  function syncControls() {
+    var btns = document.querySelectorAll('.prio-btn');
+    var k;
+    for (k = 0; k < btns.length; k++) { btns[k].setAttribute('aria-pressed', btns[k].getAttribute('data-prio') === state.priority ? 'true' : 'false'); }
+    var bbtns = document.querySelectorAll('.budget-btn');
+    for (k = 0; k < bbtns.length; k++) { bbtns[k].setAttribute('aria-pressed', bbtns[k].getAttribute('data-budget') === state.budget ? 'true' : 'false'); }
+    $('heatRange').value = String(state.heat);
+    $('familyCheck').checked = state.family;
+    $('trapSelect').value = state.trap || '';
+    updateHeatOut();
+  }
+  function updateHeatOut() {
+    var namesKo = ['', '더위에 매우 약함', '더위에 약함', '보통', '더위를 잘 견딤', '더위 OK'];
+    var namesEn = ['', 'very heat-sensitive', 'heat-sensitive', 'medium', 'heat-tolerant', 'fine with heat'];
+    $('heatOut').textContent = state.heat + (state.lang === 'en' ? ' · ' + namesEn[state.heat] : ' · ' + namesKo[state.heat]);
+  }
+
+  /* ---------- wizard ---------- */
+  function labelOf(k) { return SC.labels[k][state.lang]; }
+  function renderWizard() {
+    var rows = rankLocations(state);
+    var top = rows.slice(0, 3);
+    var w = weightsFor(state.priority, state.family, state.budget);
+    var wkeys = Object.keys(w);
+    var k;
+    var en = state.lang === 'en';
+
+    var prioText = { longest: L('가장 긴 개기일식', 'Longest totality'), clear: L('맑은 하늘 확률', 'Clearest sky'), cool: L('덜 더운 날씨', 'Cooler weather'), access: L('접근성·유럽여행', 'Access and Europe trip') }[state.priority];
+    var heatKo = ['', '더위에 매우 약함', '더위에 약함', '보통', '더위를 잘 견딤', '더위 OK'];
+    var heatEn = ['', 'very heat-sensitive', 'heat-sensitive', 'medium', 'heat-tolerant', 'fine with heat'];
+    var heatText = en ? heatEn[state.heat] : heatKo[state.heat];
+    var budgetText = { low: L('한적·가성비', 'Value and quiet'), any: L('균형', 'Balanced'), comfort: L('시설·리조트', 'Comfort and resorts') }[state.budget];
+    var famText = state.family ? L('가족 동반', 'With family') : L('가족 없음', 'No family');
+
+    var html = '';
+    html += '<p class="wiz-cond">' + esc(prioText) + ' <span class="dot">·</span> ' + esc(heatText) + ' <span class="dot">·</span> ' + esc(budgetText) + ' <span class="dot">·</span> ' + esc(famText) + '</p>';
+
+    for (k = 0; k < top.length; k++) {
+      var row = top[k];
+      var loc = row.loc;
+      var c = countryById[loc.countryId];
+      var totalShown = Math.max(0, Math.round(row.total * 10) / 10);
+      var segs = '';
+      var parts = '';
+      var j;
+      for (j = 0; j < wkeys.length; j++) {
+        var key = wkeys[j];
+        var val = row.parts[key];
+        var pct = row.base > 0 ? (val / row.base * 100) : 0;
+        segs += '<span class="seg seg-' + key + '" style="width:' + pct.toFixed(1) + '%" title="' + esc(labelOf(key)) + ' ' + val.toFixed(1) + '"></span>';
+        parts += '<span><i class="seg-' + key + '"></i>' + esc(labelOf(key)) + ' ' + val.toFixed(1) + '</span>';
+      }
+      var sorted = wkeys.slice().sort(function (a, b) { return row.parts[b] - row.parts[a]; });
+      var best1 = sorted[0];
+      var best2 = sorted.length > 1 ? sorted[1] : sorted[0];
+      var why;
+      if (en) {
+        why = 'Strengths: ' + labelOf(best1) + ' ' + row.parts[best1].toFixed(1) + ', ' + labelOf(best2) + ' ' + row.parts[best2].toFixed(1) + '. Heat penalty ' + row.penalty.toFixed(1) + '.';
+      } else {
+        why = '강점: ' + labelOf(best1) + ' ' + row.parts[best1].toFixed(1) + '점, ' + labelOf(best2) + ' ' + row.parts[best2].toFixed(1) + '점. 더위 감점 ' + row.penalty.toFixed(1) + '점.';
+      }
+      var tags = '';
+      if (loc.cloudPct !== null && loc.cloudPct <= 10) { tags += '<span class="tag">' + L('매우 맑음 (구름 ' + loc.cloudPct + '%)', 'Very clear (cloud ' + loc.cloudPct + '%)') + '</span>'; }
+      if (loc.totalitySec >= 330) { tags += '<span class="tag">' + L('최장급 개기 ' + shortDur(loc.totalitySec), 'Near-record ' + shortDur(loc.totalitySec)) + '</span>'; }
+      if (loc.tempC >= 37) { tags += '<span class="tag warn">' + L('매우 더움 (' + loc.tempC.toFixed(1) + '°C)', 'Very hot (' + loc.tempC.toFixed(1) + '°C)') + '</span>'; }
+      if (loc.crowdScore >= 5) { tags += '<span class="tag warn">' + L('숙소 매진·가격 급등 주의', 'Sold-out and price-surge risk') + '</span>'; }
+      if (loc.accessScore <= 40) { tags += '<span class="tag warn">' + L('장거리 사막 이동', 'Long desert transfer') + '</span>'; }
+      if (loc.totalitySec <= 120) { tags += '<span class="tag warn">' + L('개기가 짧음 (' + shortDur(loc.totalitySec) + ')', 'Short totality (' + shortDur(loc.totalitySec) + ')') + '</span>'; }
+
+      html += '<article class="rank-card rank' + (k + 1) + '">';
+      html += '<div class="rk-head"><span class="rk-num">' + (k + 1) + '</span><span class="rk-name">' + esc(locName(loc)) + '</span><span class="cc" style="--c:' + c.color + '">' + esc(countryName(c)) + '</span><span class="rk-score">' + totalShown.toFixed(1) + '<small> / 100</small></span></div>';
+      html += '<p class="rk-meta"><b>' + fullDur(loc.totalitySec) + '</b> · ' + L('구름', 'cloud') + ' ' + loc.cloudPct + '% · ' + loc.tempC.toFixed(1) + '°C · ' + loc.timeLocal + ' ' + esc(tzShort(loc)) + ' · ' + esc(loc.airportCode) + '</p>';
+      html += '<div class="rk-bar" aria-hidden="true">' + segs + '</div>';
+      html += '<div class="rk-parts">' + parts + '</div>';
+      html += '<p class="rk-why">' + esc(why) + '</p>';
+      html += '<p class="rk-note">' + esc(L(loc.noteKo, loc.noteEn)) + '</p>';
+      if (tags) { html += '<div class="rk-tags">' + tags + '</div>'; }
+      html += '</article>';
+    }
+
+    var wline = wkeys.map(function (key) { return key + ' ' + w[key].toFixed(2); }).join(' · ');
+    html += '<details class="formula" open><summary>' + L('점수 공식과 현재 가중치', 'Scoring formula and current weights') + '</summary>';
+    html += '<p class="small"><b>' + L('최종점수 = Σ(가중치 × 항목점수) - 더위 감점', 'Final score = sum(weight x component score) - heat penalty') + '</b></p>';
+    html += '<ul class="fx">';
+    html += '<li><b>T ' + L('개기시간', 'Totality') + '</b> = ' + L('개기초 ÷ 382 × 100', 'seconds ÷ 382 × 100') + '</li>';
+    html += '<li><b>C ' + L('맑은 하늘', 'Clear sky') + '</b> = ' + L('(100 - 구름% - 70) ÷ 30 × 100 (0~100 제한)', '(100 - cloud% - 70) ÷ 30 × 100 (clamped 0-100)') + '</li>';
+    html += '<li><b>K ' + L('시원함', 'Cooler') + '</b> = ' + L('(41.2 - 8월 최고°C) ÷ (41.2 - 24.5) × 100', '(41.2 - Aug high°C) ÷ (41.2 - 24.5) × 100') + '</li>';
+    html += '<li><b>A ' + L('접근성', 'Access') + '</b> = ' + L('공항·환승 접근성 지수 (0~100, 계획자 평가)', 'airport and transfer access index (0-100, planner rating)') + '</li>';
+    html += '<li><b>F ' + L('가족 편의', 'Family comfort') + '</b> = ' + L('숙소·시설·이동 편의 지수 (0~100, 계획자 평가)', 'lodging, facilities and transfer comfort index (0-100, planner rating)') + '</li>';
+    html += '<li><b>V ' + L('가성비·한적', 'Value and quiet') + '</b> = ' + L('100 - (혼잡도 - 1) × 25', '100 - (crowd score - 1) × 25') + '</li>';
+    html += '<li><b>' + L('더위 감점', 'Heat penalty') + '</b> = ' + L('(5 - 더위허용도) ÷ 4 × max(0, 8월 최고°C - 28) × 3.0 × (가족 동반 시 1.3)', '(5 - heat tolerance) ÷ 4 × max(0, Aug high°C - 28) × 3.0 × (1.3 with family)') + '</li>';
+    html += '</ul>';
+    html += '<p class="wline">' + L('현재 가중치(합계 1): ', 'Current weights (sum 1): ') + esc(wline) + '</p>';
+    html += '<p class="fine">' + L('A·F·혼잡도는 검증된 공항·교통·숙박 보도 사실을 바탕으로 한 상대 지수입니다(천문 수치 아님). 점수는 조건에 따른 상대 비교용입니다.', 'A, F and crowd scores are relative planner indices built on verified airport, transfer and lodging facts (not astronomical measurements). Scores compare places under your chosen conditions.') + '</p>';
+    html += '</details>';
+
+    $('wizardOut').innerHTML = html;
+  }
+
+  function renderTrap() {
+    var box = $('trapWarning');
+    if (!state.trap || !byId[state.trap]) { box.hidden = true; box.innerHTML = ''; return; }
+    var loc = byId[state.trap];
+    var tr = loc.trap;
+    var c = countryById[loc.countryId];
+    var html = '<div class="trap-warning" role="alert">';
+    html += '<h3>⚠ ' + esc(L(tr.reasonKo, tr.reasonEn)) + '</h3>';
+    html += '<p><span class="cc" style="--c:' + c.color + '">' + esc(countryName(c)) + '</span> <b>' + esc(locName(loc)) + '</b></p>';
+    html += '<div class="tw-metrics">';
+    html += '<span class="tw-chip">' + L('태양 가려짐 ', 'Sun covered ') + loc.obscurationPct + '%</span>';
+    html += '<span class="tw-chip">' + L('개기시간 ', 'Totality ') + L('0초(없음)', '0 s (none)') + '</span>';
+    html += '<span class="tw-chip">' + L('최대식 ', 'Maximum ') + loc.timeLocal + ' ' + esc(tzShort(loc)) + '</span>';
+    html += '<span class="tw-chip">' + L('중심선 거리 ', 'From centre line ') + tr.distanceKm + ' km</span>';
+    html += '</div>';
+    html += '<p>' + esc(L(tr.detailKo, tr.detailEn)) + '</p>';
+    html += '<div class="tw-next"><b>' + L('대안', 'Instead') + ':</b> ' + esc(L(tr.nearestKo, tr.nearestEn)) + '</div>';
+    html += '</div>';
+    box.innerHTML = html;
+    box.hidden = false;
+  }
+
+  /* ---------- comparison matrix ---------- */
+  var COLS = [
+    { key: 'name', ko: '관측지', en: 'Place' },
+    { key: 'total', ko: '개기시간', en: 'Totality' },
+    { key: 'time', ko: '현지 시각', en: 'Local time' },
+    { key: 'sun', ko: '태양 고도', en: 'Sun alt.' },
+    { key: 'cloud', ko: '8월 구름', en: 'Aug cloud' },
+    { key: 'temp', ko: '8월 최고', en: 'Aug high' },
+    { key: 'airport', ko: '공항 · 환승', en: 'Airport · transfer', nosort: true }
+  ];
+  var DEFAULT_DIR = { total: 'desc', time: 'asc', sun: 'asc', cloud: 'asc', temp: 'asc', name: 'asc' };
+  function sortedInPath() {
+    var rows = [];
+    var j;
+    for (j = 0; j < LOCS.length; j++) { if (LOCS[j].inPath) { rows.push(LOCS[j]); } }
+    var k = state.sortKey;
+    var dir = state.sortDir === 'asc' ? 1 : -1;
+    rows.sort(function (a, b) {
+      var va;
+      var vb;
+      if (k === 'name') { va = locName(a); vb = locName(b); return va.localeCompare(vb) * dir; }
+      if (k === 'total') { va = a.totalitySec; vb = b.totalitySec; }
+      else if (k === 'time') { va = utcMinutes(a); vb = utcMinutes(b); }
+      else if (k === 'sun') { va = a.sunAlt; vb = b.sunAlt; }
+      else if (k === 'cloud') { va = a.cloudPct; vb = b.cloudPct; }
+      else if (k === 'temp') { va = a.tempC; vb = b.tempC; }
+      else { va = a.totalitySec; vb = b.totalitySec; }
+      if (va === vb) { return b.totalitySec - a.totalitySec; }
+      return (va < vb ? -1 : 1) * dir;
+    });
+    return rows;
+  }
+  function renderMatrix() {
+    var head = '<tr>';
+    var k;
+    for (k = 0; k < COLS.length; k++) {
+      var col = COLS[k];
+      var label = L(col.ko, col.en);
+      if (col.nosort) {
+        head += '<th scope="col">' + esc(label) + '</th>';
+      } else {
+        var active = state.sortKey === col.key;
+        var asc = active ? (state.sortDir === 'asc' ? 'ascending' : 'descending') : 'none';
+        var arrow = active ? (state.sortDir === 'asc' ? '▲' : '▼') : '↕';
+        head += '<th scope="col" aria-sort="' + asc + '"><button type="button" class="sortbtn" data-sort="' + col.key + '">' + esc(label) + ' <span class="arrow">' + arrow + '</span></button></th>';
+      }
+    }
+    head += '</tr>';
+    $('tableHead').innerHTML = head;
+
+    var rowsHtml = '';
+    var rows = sortedInPath();
+    var j;
+    for (j = 0; j < rows.length; j++) {
+      var l = rows[j];
+      var c = countryById[l.countryId];
+      var kind = l.timeKind === 'start' ? L('개기 시작', 'totality starts') : L('최대식', 'maximum');
+      rowsHtml += '<tr>';
+      rowsHtml += '<td><span class="place">' + esc(locName(l)) + '</span> <span class="cc" style="--c:' + c.color + '">' + esc(countryName(c)) + '</span><span class="sub2">' + esc(L(l.regionKo || '', l.regionEn || '')) + '</span></td>';
+      rowsHtml += '<td class="num"><span class="big">' + fullDur(l.totalitySec) + '</span><span class="sub2">' + l.totalitySec + 's</span></td>';
+      rowsHtml += '<td class="num">' + l.timeLocal + ' ' + esc(tzShort(l)) + '<span class="sub2">' + kind + '</span></td>';
+      rowsHtml += '<td class="num">' + l.sunAlt + '°</td>';
+      rowsHtml += '<td class="num">' + l.cloudPct + '%</td>';
+      rowsHtml += '<td class="num">' + l.tempC.toFixed(1) + '°C</td>';
+      rowsHtml += '<td><b>' + esc(l.airportCode) + '</b><span class="sub2">' + esc(L(l.transferKo, l.transferEn)) + '</span></td>';
+      rowsHtml += '</tr>';
+    }
+    var trapIds = ['seville', 'giza', 'aswan'];
+    for (j = 0; j < trapIds.length; j++) {
+      var t = byId[trapIds[j]];
+      var tc = countryById[t.countryId];
+      var tkind = L('최대식', 'maximum');
+      rowsHtml += '<tr class="trap-row">';
+      rowsHtml += '<td><span class="place">' + esc(locName(t)) + '</span> <span class="cc" style="--c:' + tc.color + '">' + esc(countryName(tc)) + '</span><span class="trap-badge">⚠ ' + t.obscurationPct + '% ' + L('부분일식', 'partial') + '</span></td>';
+      rowsHtml += '<td class="num"><span class="no" style="color:#b91c1c;font-weight:800">' + L('없음', 'none') + '</span><span class="sub2">' + L('개기 0초', '0 s totality') + '</span></td>';
+      rowsHtml += '<td class="num">' + t.timeLocal + ' ' + esc(tzShort(t)) + '<span class="sub2">' + tkind + '</span></td>';
+      rowsHtml += '<td class="num">' + t.sunAlt + '°</td>';
+      rowsHtml += '<td class="num">' + (t.cloudPct === null ? 'n/a' : t.cloudPct + '%') + '</td>';
+      rowsHtml += '<td class="num">' + t.tempC.toFixed(1) + '°C</td>';
+      rowsHtml += '<td><b>' + esc(t.airportCode) + '</b><span class="sub2">' + esc(L(t.transferKo, t.transferEn)) + '</span></td>';
+      rowsHtml += '</tr>';
+    }
+    $('tableBody').innerHTML = rowsHtml;
+  }
+
+  /* ---------- bars ---------- */
+  function renderBars() {
+    var inPath = [];
+    var j;
+    for (j = 0; j < LOCS.length; j++) { if (LOCS[j].inPath) { inPath.push(LOCS[j]); } }
+    var panels = [
+      {
+        key: 'total',
+        title: L('개기시간 (초, 막대 축 0~382)', 'Totality (sec, axis 0-382)'),
+        sub: L('도시 중심의 개기 지속시간', 'Totality duration at the town centre'),
+        rows: inPath.slice().sort(function (a, b) { return b.totalitySec - a.totalitySec; }),
+        val: function (l) { return l.totalitySec; },
+        min: 0, max: SC.maxTotalitySec,
+        text: function (l) { return fullDur(l.totalitySec); },
+        color: function () { return '#f59e0b'; }
+      },
+      {
+        key: 'clear',
+        title: L('맑음 기후값 (100 - 구름%, 막대 축 60~100%)', 'Clear-sky climate (100 - cloud%, axis 60-100%)'),
+        sub: L('NASA POWER 8월 평균 구름량 기준', 'Based on NASA POWER mean August cloud'),
+        rows: inPath.slice().sort(function (a, b) { return a.cloudPct - b.cloudPct; }),
+        val: function (l) { return 100 - l.cloudPct; },
+        min: 60, max: 100,
+        text: function (l) { return (100 - l.cloudPct) + '%'; },
+        color: function () { return '#38bdf8'; }
+      },
+      {
+        key: 'temp',
+        title: L('8월 평균 최고기온 (°C, 막대 축 20~42)', 'August mean high (°C, axis 20-42)'),
+        sub: L('낮을수록 시원함 (위에서부터 시원한 순)', 'Cooler at the top'),
+        rows: inPath.slice().sort(function (a, b) { return a.tempC - b.tempC; }),
+        val: function (l) { return l.tempC; },
+        min: 20, max: 42,
+        text: function (l) { return l.tempC.toFixed(1) + '°C'; },
+        color: function (l) { return l.tempC >= 37 ? '#ef4444' : (l.tempC >= 32 ? '#f97316' : (l.tempC >= 29 ? '#f59e0b' : '#10b981')); }
+      }
+    ];
+    var html = '';
+    var p;
+    var r;
+    for (p = 0; p < panels.length; p++) {
+      var panel = panels[p];
+      html += '<div class="bar-panel"><h3>' + esc(panel.title) + '</h3><div class="bp-sub">' + esc(panel.sub) + '</div>';
+      for (r = 0; r < panel.rows.length; r++) {
+        var l = panel.rows[r];
+        var v = panel.val(l);
+        var width = clamp((v - panel.min) / (panel.max - panel.min) * 100, 3, 100);
+        html += '<div class="bar-row"><span class="bar-name">' + esc(locName(l)) + '</span><span class="bar-track"><span class="bar-fill" style="width:' + width.toFixed(1) + '%;background:' + panel.color(l) + '"></span></span><span class="bar-val">' + esc(panel.text(l)) + '</span></div>';
+      }
+      html += '</div>';
+    }
+    $('barChart').innerHTML = html;
+  }
+
+  /* ---------- path SVG ---------- */
+  var CENTER = [[-9, 35.9], [-6.3, 35.70], [-5.83, 35.80], [-5.3, 35.72], [-4.42, 35.88], [-3.0, 36.0], [-1.0, 35.95], [4.0, 35.75], [10.8, 34.45], [15.0, 33.4], [20.1, 32.05], [25.5, 29.65], [29.0, 27.65], [31.13, 26.81], [33.19, 25.50], [36.5, 23.7]];
+  function pMain(lon, lat) { return [36 + (lon + 9) * 11.9, 44 + (39 - lat) * 14.0]; }
+  function pInset(lon, lat) { return [36 + (lon + 7.2) * 75, 305 + (37.45 - lat) * 88.2]; }
+  function ptsOf(proj, arr) {
+    var out = [];
+    for (var k = 0; k < arr.length; k++) {
+      var q = proj(arr[k][0], arr[k][1]);
+      out.push(q[0].toFixed(1) + ',' + q[1].toFixed(1));
+    }
+    return out.join(' ');
+  }
+  var MAIN_OFF = { seville: [9, -6, 'start'], sfax: [10, -4, 'start'], djerba: [10, 14, 'start'], siwa: [-10, 16, 'end'], sohag: [-10, -2, 'end'], luxor: [10, 4, 'start'], giza: [-10, -8, 'end'], aswan: [-10, 16, 'end'] };
+  var INSET_OFF = { cadiz: [9, -6, 'start'], vejer: [-9, 12, 'end'], tarifa: [-9, 14, 'end'], gibraltar: [9, -7, 'start'], estepona: [9, 4, 'start'], malaga: [-9, -8, 'end'], ceuta: [9, 5, 'start'], tangier: [-9, 5, 'end'], chefchaouen: [9, 2, 'start'], seville: [9, 4, 'start'] };
+  var SHORT_NAME = { djerba: ['제르바', 'Djerba'], vejer: ['베헤르', 'Vejer'] };
+
+  function svgMarker(loc, proj, off) {
+    var p = proj(loc.lon, loc.lat);
+    var nm = locName(loc);
+    var cls = 'mk' + (loc.inPath ? '' : ' trap') + (state.focus === loc.id ? ' sel' : '');
+    var aria = nm + (loc.inPath ? ' ' + fullDur(loc.totalitySec) : ' ' + L('부분일식 ', 'partial ') + loc.obscurationPct + '%');
+    var s = '<g class="' + cls + '" data-id="' + loc.id + '" tabindex="0" role="button" aria-pressed="' + (state.focus === loc.id ? 'true' : 'false') + '" aria-label="' + esc(aria) + '">';
+    if (loc.inPath) {
+      s += '<circle cx="' + p[0].toFixed(1) + '" cy="' + p[1].toFixed(1) + '" r="4.8"/>';
+    } else {
+      s += '<path d="M' + p[0].toFixed(1) + ',' + (p[1] - 6).toFixed(1) + ' L' + (p[0] + 6).toFixed(1) + ',' + (p[1] + 5).toFixed(1) + ' L' + (p[0] - 6).toFixed(1) + ',' + (p[1] + 5).toFixed(1) + ' Z"/>';
+    }
+    if (off) {
+      var sn = SHORT_NAME[loc.id] ? (state.lang === 'en' ? SHORT_NAME[loc.id][1] : SHORT_NAME[loc.id][0]) : nm;
+      var label = loc.inPath ? (sn + ' ' + shortDur(loc.totalitySec) + (loc.id === 'sohag' ? ' ★' : '')) : (sn + ' · ' + loc.obscurationPct + '% ' + L('부분', 'partial'));
+      s += '<text x="' + (p[0] + off[0]).toFixed(1) + '" y="' + (p[1] + off[1]).toFixed(1) + '" text-anchor="' + off[2] + '">' + esc(label) + '</text>';
+    }
+    s += '</g>';
+    return s;
+  }
+
+  function renderPath() {
+    var en = state.lang === 'en';
+    var out = [];
+    var k;
+    out.push('<title id="pathSvgTitle">' + (en ? 'Schematic map of the 2 August 2027 total solar eclipse path, Morocco to Egypt' : '2027년 8월 2일 개기일식 경로 개략도: 모로코에서 이집트까지') + '</title>');
+    out.push('<desc id="pathSvgDesc">' + (en ? 'Band of totality, centre line, verified places and partial-eclipse trap cities. Schematic, near-conformal, not a survey map.' : '개기 경로 띠, 중심선, 검증 도시, 부분일식 함정 도시를 표시한 개략도. 등각 근사이며 측량 지도가 아님.') + '</desc>');
+    out.push('<rect x="1" y="1" width="758" height="598" rx="18" fill="#0d1430" stroke="#22305f"/>');
+    out.push('<defs><clipPath id="mainClip"><rect x="36" y="44" width="541" height="238" rx="8"/></clipPath><clipPath id="insetClip"><rect x="36" y="305" width="270" height="210" rx="8"/></clipPath></defs>');
+
+    /* main grid */
+    var lonTicks = [-8, 0, 8, 16, 24, 32];
+    for (k = 0; k < lonTicks.length; k++) {
+      var lon = lonTicks[k];
+      var gx = pMain(lon, 0)[0].toFixed(1);
+      out.push('<line x1="' + gx + '" y1="44" x2="' + gx + '" y2="282" stroke="#1b2854" stroke-width="1"/>');
+      var lonLab = lon < 0 ? Math.abs(lon) + '°W' : (lon === 0 ? '0°' : lon + '°E');
+      out.push('<text x="' + gx + '" y="38" text-anchor="middle" class="ax">' + lonLab + '</text>');
+    }
+    var latTicks = [24, 28, 32, 36];
+    for (k = 0; k < latTicks.length; k++) {
+      var lat = latTicks[k];
+      var gy = pMain(0, lat)[1];
+      out.push('<line x1="36" y1="' + gy.toFixed(1) + '" x2="577" y2="' + gy.toFixed(1) + '" stroke="#1b2854" stroke-width="1"/>');
+      out.push('<text x="32" y="' + (gy + 3).toFixed(1) + '" text-anchor="end" class="ax">' + lat + '°N</text>');
+    }
+
+    /* main band + centre line */
+    var mainPts = ptsOf(pMain, CENTER);
+    out.push('<g clip-path="url(#mainClip)">');
+    out.push('<polyline points="' + mainPts + '" fill="none" stroke="#f59e0b" stroke-opacity="0.24" stroke-width="32.5" stroke-linejoin="round" stroke-linecap="round"/>');
+    out.push('<polyline points="' + mainPts + '" fill="none" stroke="#fde68a" stroke-width="1.2" stroke-dasharray="5 4"/>');
+    out.push('</g>');
+
+    /* cluster callout */
+    out.push('<ellipse cx="78" cy="84" rx="28" ry="23" fill="none" stroke="#fbbf24" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.8"/>');
+    out.push('<text x="106" y="122" class="lbl" fill="#fde68a">' + (en ? 'Strait area: 9 places' : '지브롤터 해협권 9곳') + '</text>');
+    out.push('<text x="106" y="134" class="lbl" fill="#fde68a">' + (en ? '→ zoomed box below' : '→ 아래 확대도') + '</text>');
+    out.push('<line x1="104" y1="119" x2="95" y2="99" stroke="#fbbf24" stroke-width="1"/>');
+
+    /* markers on main map */
+    for (k = 0; k < LOCS.length; k++) {
+      var loc = LOCS[k];
+      if (loc.inPath) {
+        if (loc.lon < -3) {
+          out.push(svgMarker(loc, pMain, null));
+        } else {
+          out.push(svgMarker(loc, pMain, MAIN_OFF[loc.id] || [9, 4, 'start']));
+        }
+      } else {
+        out.push(svgMarker(loc, pMain, MAIN_OFF[loc.id] || [9, -6, 'start']));
+      }
+    }
+
+    /* legend box */
+    out.push('<rect x="620" y="44" width="124" height="238" rx="10" fill="#111a3d" stroke="#22305f"/>');
+    out.push('<text x="630" y="62" class="lgt">' + (en ? 'Legend' : '범례') + '</text>');
+    out.push('<rect x="630" y="72" width="26" height="10" fill="#f59e0b" fill-opacity="0.3"/>');
+    out.push('<text x="662" y="77" class="ax">' + (en ? 'Totality path' : '개기 경로') + '</text>');
+    out.push('<text x="662" y="87" class="ax">' + (en ? 'about 258 km wide' : '폭 약 258 km') + '</text>');
+    out.push('<line x1="630" y1="102" x2="656" y2="102" stroke="#fde68a" stroke-width="1.2" stroke-dasharray="5 4"/>');
+    out.push('<text x="662" y="105" class="ax">' + (en ? 'Centre line' : '중심선') + '</text>');
+    out.push('<circle cx="638" cy="119" r="4.6" fill="#fbbf24" stroke="#0b1026" stroke-width="1.5"/>');
+    out.push('<text x="662" y="122" class="ax">' + (en ? 'Verified totality' : '검증 개기 도시') + '</text>');
+    out.push('<path d="M638,136 L644,146 L632,146 Z" fill="#ef4444" stroke="#0b1026" stroke-width="1"/>');
+    out.push('<text x="662" y="144" class="ax">' + (en ? 'Partial trap city' : '부분일식 함정') + '</text>');
+    out.push('<text x="630" y="162" class="ax" fill="#fde68a">★ ' + (en ? 'max duration near Sohag' : '최대 지속점(소하그 인근)') + '</text>');
+    out.push('<text x="630" y="182" class="nt">' + (en ? 'Schematic, near-conformal.' : '개략도(등각 근사).') + '</text>');
+    out.push('<text x="630" y="194" class="nt">' + (en ? 'Not a survey map.' : '축척 지도 아님.') + '</text>');
+    out.push('<text x="630" y="214" class="nt">' + (en ? 'Libya (Benghazi 6m09s)' : '리비아 벵가지 6m09s') + '</text>');
+    out.push('<text x="630" y="226" class="nt">' + (en ? 'excluded: level 4' : '은 여행금지(4단계)로') + '</text>');
+    out.push('<text x="630" y="238" class="nt">' + (en ? 'travel ban.' : '계획에서 제외.') + '</text>');
+    out.push('<text x="630" y="262" class="nt">' + (en ? 'Check 0404.go.kr' : '여행경보는 0404.go.kr') + '</text>');
+    out.push('<text x="630" y="274" class="nt">' + (en ? 'before booking.' : '에서 최신 확인.') + '</text>');
+
+    /* inset */
+    out.push('<text x="36" y="297" class="panelTitle">' + (en ? 'Zoom: Strait of Gibraltar' : '확대: 지브롤터 해협') + '</text>');
+    out.push('<text x="306" y="297" text-anchor="end" class="ax">' + (en ? 'Spain CEST · Morocco GMT' : '스페인 CEST · 모로코 GMT') + '</text>');
+    out.push('<rect x="36" y="305" width="270" height="210" rx="10" fill="#0d1430" stroke="#2a3a72"/>');
+    var insetPts = ptsOf(pInset, CENTER);
+    out.push('<g clip-path="url(#insetClip)">');
+    out.push('<polyline points="' + insetPts + '" fill="none" stroke="#f59e0b" stroke-opacity="0.24" stroke-width="204.6" stroke-linejoin="round" stroke-linecap="round"/>');
+    out.push('<polyline points="' + insetPts + '" fill="none" stroke="#fde68a" stroke-width="1.2" stroke-dasharray="5 4"/>');
+    out.push('</g>');
+    out.push('<rect x="36" y="305" width="270" height="210" rx="10" fill="none" stroke="#2a3a72"/>');
+    for (k = 0; k < LOCS.length; k++) {
+      var il = LOCS[k];
+      if ((il.inPath && il.lon < -3) || il.id === 'seville') {
+        out.push(svgMarker(il, pInset, INSET_OFF[il.id] || [9, 4, 'start']));
+      }
+    }
+
+    /* chart */
+    function xC(lon2) { return 322 + (lon2 + 9) * 9.0; }
+    function yD(sec) { return 404 - sec / 400 * 80; }
+    function yA(alt) { return 506 - alt / 90 * 64; }
+    out.push('<text x="322" y="297" class="panelTitle">' + (en ? 'Totality and Sun altitude by longitude' : '경도별 개기시간과 태양 고도') + '</text>');
+    out.push('<text x="322" y="314" class="pt gold">' + (en ? '● Totality (sec, 0-400)' : '● 개기시간 (초, 0~400)') + '</text>');
+    var dTicks = [0, 200, 400];
+    for (k = 0; k < dTicks.length; k++) {
+      var dy = yD(dTicks[k]);
+      out.push('<line x1="322" y1="' + dy.toFixed(1) + '" x2="731" y2="' + dy.toFixed(1) + '" stroke="#1b2854" stroke-width="1"/>');
+      out.push('<text x="318" y="' + (dy + 3).toFixed(1) + '" text-anchor="end" class="ax">' + dTicks[k] + '</text>');
+    }
+    out.push('<text x="322" y="430" class="pt sky">' + (en ? '● Sun altitude (deg, 0-90)' : '● 태양 고도 (도, 0~90)') + '</text>');
+    var aTicks = [0, 45, 90];
+    for (k = 0; k < aTicks.length; k++) {
+      var ay = yA(aTicks[k]);
+      out.push('<line x1="322" y1="' + ay.toFixed(1) + '" x2="731" y2="' + ay.toFixed(1) + '" stroke="#1b2854" stroke-width="1"/>');
+      out.push('<text x="318" y="' + (ay + 3).toFixed(1) + '" text-anchor="end" class="ax">' + aTicks[k] + '°</text>');
+    }
+    var lineIds = ['ceuta', 'sfax', 'siwa', 'sohag', 'luxor'];
+    var durIds = ['ceuta', 'sfax', 'djerba', 'siwa', 'sohag', 'luxor'];
+    var dLine = [];
+    var aLine = [];
+    for (k = 0; k < lineIds.length; k++) {
+      var ll = byId[lineIds[k]];
+      dLine.push(xC(ll.lon).toFixed(1) + ',' + yD(ll.totalitySec).toFixed(1));
+      aLine.push(xC(ll.lon).toFixed(1) + ',' + yA(ll.sunAlt).toFixed(1));
+    }
+    out.push('<polyline points="' + dLine.join(' ') + '" fill="none" stroke="#fbbf24" stroke-width="1.4" stroke-dasharray="4 3"/>');
+    out.push('<polyline points="' + aLine.join(' ') + '" fill="none" stroke="#38bdf8" stroke-width="1.4"/>');
+    for (k = 0; k < durIds.length; k++) {
+      var dl = byId[durIds[k]];
+      out.push('<circle cx="' + xC(dl.lon).toFixed(1) + '" cy="' + yD(dl.totalitySec).toFixed(1) + '" r="3.6" fill="#fbbf24" stroke="#0d1430" stroke-width="1.2"/>');
+      out.push('<circle cx="' + xC(dl.lon).toFixed(1) + '" cy="' + yA(dl.sunAlt).toFixed(1) + '" r="3.6" fill="#38bdf8" stroke="#0d1430" stroke-width="1.2"/>');
+    }
+    /* duration labels */
+    out.push('<text x="350" y="337" class="ax" fill="#fde68a">' + (en ? 'Ceuta 4m48s' : '세우타 4m48s') + '</text>');
+    out.push('<text x="508" y="333" class="ax" fill="#fde68a">' + (en ? 'Sfax 5m39s' : '스팍스 5m39s') + '</text>');
+    out.push('<text x="508" y="358" class="ax" fill="#fde68a">' + (en ? 'Djerba 4m41s' : '제르바 4m41s') + '</text>');
+    out.push('<text x="632.7" y="352" text-anchor="middle" class="ax" fill="#fde68a">' + (en ? 'Siwa 5m31s' : '시와 5m31s') + '</text>');
+    out.push('<text x="731" y="370" text-anchor="end" class="ax" fill="#fde68a">' + (en ? 'Sohag 6m22s · Luxor 6m21s' : '소하그 6m22s · 룩소르 6m21s') + '</text>');
+    /* altitude labels */
+    out.push('<text x="362" y="475" class="ax" fill="#7dd3fc">38°</text>');
+    out.push('<text x="508" y="460" class="ax" fill="#7dd3fc">56°</text>');
+    out.push('<text x="626" y="448" text-anchor="end" class="ax" fill="#7dd3fc">76°</text>');
+    out.push('<text x="731" y="461" text-anchor="end" class="ax" fill="#7dd3fc">81~82°</text>');
+    /* cloud climate strip */
+    function yC(pct) { return 576 - pct / 30 * 32; }
+    out.push('<text x="322" y="532" class="pt" fill="#86efac">' + (en ? '● August cloud (%, lower is clearer)' : '● 8월 평균 구름량 (%, 낮을수록 맑음)') + '</text>');
+    var cTicks = [0, 10, 20, 30];
+    for (k = 0; k < cTicks.length; k++) {
+      var cy = yC(cTicks[k]);
+      out.push('<line x1="322" y1="' + cy.toFixed(1) + '" x2="731" y2="' + cy.toFixed(1) + '" stroke="#1b2854" stroke-width="1"/>');
+      out.push('<text x="318" y="' + (cy + 3).toFixed(1) + '" text-anchor="end" class="ax">' + cTicks[k] + '%</text>');
+    }
+    for (k = 0; k < LOCS.length; k++) {
+      var cl = LOCS[k];
+      if (!cl.inPath) { continue; }
+      var ccol = cl.cloudPct <= 12 ? '#34d399' : (cl.cloudPct <= 20 ? '#fbbf24' : '#fb7185');
+      out.push('<circle cx="' + xC(cl.lon).toFixed(1) + '" cy="' + yC(cl.cloudPct).toFixed(1) + '" r="3.2" fill="' + ccol + '" stroke="#0d1430" stroke-width="1"/>');
+    }
+    out.push('<text x="372" y="552" class="ax" fill="#e2e8f0">' + (en ? 'Strait 19-26%' : '해협권 19~26%') + '</text>');
+    out.push('<text x="508" y="552" class="ax" fill="#e2e8f0">' + (en ? 'Sfax 20%' : '스팍스 20%') + '</text>');
+    out.push('<text x="508.5" y="570" class="ax" fill="#e2e8f0">' + (en ? 'Djerba 14%' : '제르바 14%') + '</text>');
+    out.push('<text x="624" y="575" text-anchor="end" class="ax" fill="#e2e8f0">' + (en ? 'Siwa 10%' : '시와 10%') + '</text>');
+    out.push('<text x="731" y="552" text-anchor="end" class="ax" fill="#e2e8f0">' + (en ? 'Sohag 7% · Luxor 9%' : '소하그 7% · 룩소르 9%') + '</text>');
+    out.push('<text x="322" y="592" class="nt">' + (en ? 'NASA POWER 2001-2025 climate mean, not a forecast. Dots: green 12% or less, amber 13-20%, pink 21% or more.' : 'NASA POWER 2001-2025 기후값(예보 아님). 점: 초록 12% 이하 · 노랑 13~20% · 분홍 21% 이상.') + '</text>');
+    /* x ticks */
+    for (k = 0; k < lonTicks.length; k++) {
+      var xl = lonTicks[k];
+      var tx = xC(xl).toFixed(1);
+      var tlab = xl < 0 ? Math.abs(xl) + '°W' : (xl === 0 ? '0°' : xl + '°E');
+      out.push('<text x="' + tx + '" y="520" text-anchor="middle" class="ax">' + tlab + '</text>');
+    }
+
+    var svg = $('pathSvg');
+    svg.innerHTML = out.join('');
+    var marks = svg.querySelectorAll('.mk');
+    for (k = 0; k < marks.length; k++) {
+      (function (el) {
+        el.addEventListener('click', function () { setFocus(el.getAttribute('data-id')); });
+        el.addEventListener('keydown', function (ev) {
+          if (ev.key === 'Enter' || ev.key === ' ' || ev.key === 'Spacebar') {
+            ev.preventDefault();
+            setFocus(el.getAttribute('data-id'));
+          }
+        });
+      })(marks[k]);
+    }
+  }
+  function setFocus(id) {
+    if (!byId[id]) { return; }
+    state.focus = id;
+    writeHash();
+    renderPath();
+    renderPathDetail();
+    var el = document.querySelector('#pathSvg .mk[data-id="' + id + '"]');
+    if (el && el.focus) { try { el.focus(); } catch (e) { /* ignore */ } }
+  }
+  function renderPathDetail() {
+    var loc = byId[state.focus] || byId.sohag;
+    var c = countryById[loc.countryId];
+    var en = state.lang === 'en';
+    var badge = loc.inPath
+      ? '<span class="badge gold">' + L('개기 ', 'Totality ') + fullDur(loc.totalitySec) + '</span>'
+      : '<span class="badge red">' + L('부분일식 ', 'Partial ') + loc.obscurationPct + '% · ' + L('개기 없음', 'no totality') + '</span>';
+    var kind = loc.inPath ? (loc.timeKind === 'start' ? L('개기 시작', 'totality starts') : L('최대식', 'maximum')) : L('최대식', 'maximum');
+    var html = '';
+    html += '<div class="pd-head"><h3>' + esc(locName(loc)) + '</h3><span class="cc" style="--c:' + c.color + '">' + esc(countryName(c)) + '</span>' + badge + '</div>';
+    html += '<div class="pd-grid">';
+    html += '<div class="pd-item"><span class="k">' + L('현지 시각', 'Local time') + '</span><span class="v">' + loc.timeLocal + ' ' + esc(tzShort(loc)) + ' <small>' + kind + '</small></span></div>';
+    html += '<div class="pd-item"><span class="k">' + L('태양 고도', 'Sun altitude') + '</span><span class="v">' + loc.sunAlt + '°</span></div>';
+    html += '<div class="pd-item"><span class="k">' + L('8월 평균 구름', 'August mean cloud') + '</span><span class="v">' + (loc.cloudPct === null ? L('자료 없음', 'not compiled') : loc.cloudPct + '%') + '</span></div>';
+    html += '<div class="pd-item"><span class="k">' + L('8월 평균 최고기온', 'August mean high') + '</span><span class="v">' + loc.tempC.toFixed(1) + '°C</span></div>';
+    html += '<div class="pd-item"><span class="k">' + L('공항 · 환승', 'Airport · transfer') + '</span><span class="v">' + esc(L(loc.airportKo, loc.airportEn)) + '</span></div>';
+    html += '<div class="pd-item"><span class="k">' + L('여행경보', 'Travel advisory') + '</span><span class="v"><small>' + esc(L(loc.advisoryKo, loc.advisoryEn)) + '</small></span></div>';
+    html += '</div>';
+    html += '<p class="pd-note">' + esc(L(loc.noteKo, loc.noteEn)) + '</p>';
+    html += '<p class="pd-note"><b>' + L('환승 메모', 'Transfer note') + ':</b> ' + esc(L(loc.transferKo, loc.transferEn)) + '</p>';
+    if (!loc.inPath && loc.trap) {
+      html += '<div class="pd-trap">⚠ <b>' + esc(L(loc.trap.reasonKo, loc.trap.reasonEn)) + '</b><br>' + esc(L(loc.trap.detailKo, loc.trap.detailEn)) + '<br>' + esc(L(loc.trap.nearestKo, loc.trap.nearestEn)) + '</div>';
+    }
+    $('pathDetail').innerHTML = html;
+  }
+
+  /* ---------- checklist ---------- */
+  function updateCheckProgress() {
+    var boxes = document.querySelectorAll('#checklist input[type=checkbox]');
+    var n = 0;
+    var total = boxes.length;
+    for (var k = 0; k < boxes.length; k++) { if (boxes[k].checked) { n++; } }
+    $('checkProgress').textContent = L('확인한 항목 ' + n + ' / ' + total, 'Checked ' + n + ' / ' + total);
+  }
+  function loadChecks() {
+    var arr = [];
+    try { arr = JSON.parse(window.localStorage.getItem(CHECK_KEY) || '[]'); } catch (e) { arr = []; }
+    if (!Array.isArray(arr)) { arr = []; }
+    var boxes = document.querySelectorAll('#checklist input[type=checkbox]');
+    for (var k = 0; k < boxes.length; k++) {
+      boxes[k].checked = arr.indexOf(boxes[k].getAttribute('data-check')) >= 0;
+      boxes[k].addEventListener('change', saveChecks);
+    }
+    updateCheckProgress();
+  }
+  function saveChecks() {
+    var boxes = document.querySelectorAll('#checklist input[type=checkbox]');
+    var arr = [];
+    for (var k = 0; k < boxes.length; k++) { if (boxes[k].checked) { arr.push(boxes[k].getAttribute('data-check')); } }
+    try { window.localStorage.setItem(CHECK_KEY, JSON.stringify(arr)); } catch (e) { /* ignore */ }
+    updateCheckProgress();
+  }
+
+  /* ---------- countdown ---------- */
+  var TARGET_2027 = Date.parse(META.greatestUtc);
+  var TARGET_2028 = Date.parse(META.nextEclipse.maxUtc);
+  var lastCountMode = '';
+  function tick() {
+    var now = Date.now();
+    var target = TARGET_2027;
+    var mode = 'e2027';
+    if (now >= TARGET_2027) { target = TARGET_2028; mode = 'e2028'; }
+    var diff = Math.max(0, target - now);
+    var d = Math.floor(diff / 86400000);
+    var h = Math.floor(diff % 86400000 / 3600000);
+    var m = Math.floor(diff % 3600000 / 60000);
+    var s = Math.floor(diff % 60000 / 1000);
+    $('cdD').textContent = String(d);
+    $('cdH').textContent = pad2(h);
+    $('cdM').textContent = pad2(m);
+    $('cdS').textContent = pad2(s);
+    if (mode !== lastCountMode) {
+      lastCountMode = mode;
+      var cap = $('cdCaption');
+      if (mode === 'e2027') {
+        cap.innerHTML = '<span class="l ko">2027-08-02 최대식(UTC 10:07, 이집트 룩소르 인근)까지</span><span class="l en">Until greatest eclipse on 2 Aug 2027 (10:07 UTC, near Luxor, Egypt)</span>';
+      } else {
+        var nk = META.nextEclipse;
+        cap.innerHTML = '<span class="l ko">2027 개기일식은 끝났습니다. 다음 개기일식(' + nk.dateIso + ' ' + nk.cityKo + ')까지</span><span class="l en">The 2027 eclipse has passed. Next totality (' + nk.dateIso + ', ' + nk.cityEn + ') in</span>';
+      }
+    }
+  }
+
+  /* ---------- share / reset ---------- */
+  function copyFallback(text, done) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    done(ok);
+  }
+  function shareLink() {
+    writeHash();
+    var url = window.location.href;
+    var status = $('shareStatus');
+    function done(ok) {
+      status.textContent = ok ? L('링크를 복사했습니다.', 'Link copied.') : L('주소창의 링크를 복사하세요.', 'Copy the link from the address bar.');
+      window.setTimeout(function () { status.textContent = ''; }, 3500);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () { done(true); }, function () { copyFallback(url, done); });
+    } else {
+      copyFallback(url, done);
+    }
+  }
+  function resetState() {
+    state.priority = DEFAULTS.priority;
+    state.heat = DEFAULTS.heat;
+    state.family = DEFAULTS.family;
+    state.budget = DEFAULTS.budget;
+    state.sortKey = DEFAULTS.sortKey;
+    state.sortDir = DEFAULTS.sortDir;
+    state.trap = '';
+    state.focus = DEFAULTS.focus;
+    syncControls();
+    renderAll();
+    writeHash();
+  }
+  function applyPreset(name) {
+    var p = PRESETS[name];
+    if (!p) { return; }
+    state.priority = p.priority;
+    state.heat = p.heat;
+    state.family = p.family;
+    state.budget = p.budget;
+    syncControls();
+    renderAll();
+    writeHash();
+  }
+
+  function renderAll() {
+    applyLang();
+    updateHeatOut();
+    renderWizard();
+    renderTrap();
+    renderMatrix();
+    renderBars();
+    renderPath();
+    renderPathDetail();
+    updateCheckProgress();
+  }
+
+  function bindEvents() {
+    var k;
+    var pb = document.querySelectorAll('.prio-btn');
+    for (k = 0; k < pb.length; k++) {
+      pb[k].addEventListener('click', function () {
+        state.priority = this.getAttribute('data-prio');
+        syncControls();
+        renderWizard();
+        writeHash();
+      });
+    }
+    var bb = document.querySelectorAll('.budget-btn');
+    for (k = 0; k < bb.length; k++) {
+      bb[k].addEventListener('click', function () {
+        state.budget = this.getAttribute('data-budget');
+        syncControls();
+        renderWizard();
+        writeHash();
+      });
+    }
+    var pr = document.querySelectorAll('.preset');
+    for (k = 0; k < pr.length; k++) {
+      pr[k].addEventListener('click', function () { applyPreset(this.getAttribute('data-preset')); });
+    }
+    $('heatRange').addEventListener('input', function () {
+      state.heat = parseInt(this.value, 10) || 3;
+      updateHeatOut();
+      renderWizard();
+      writeHash();
+    });
+    $('familyCheck').addEventListener('change', function () {
+      state.family = this.checked;
+      renderWizard();
+      writeHash();
+    });
+    $('trapSelect').addEventListener('change', function () {
+      state.trap = this.value || '';
+      renderTrap();
+      writeHash();
+    });
+    $('shareBtn').addEventListener('click', shareLink);
+    $('resetBtn').addEventListener('click', resetState);
+    $('langToggle').addEventListener('click', function () {
+      state.lang = state.lang === 'ko' ? 'en' : 'ko';
+      renderAll();
+      writeHash();
+    });
+    $('tableHead').addEventListener('click', function (ev) {
+      var t = ev.target;
+      while (t && t !== this && !(t.getAttribute && t.getAttribute('data-sort'))) { t = t.parentNode; }
+      if (!t || t === this) { return; }
+      var key = t.getAttribute('data-sort');
+      if (!key) { return; }
+      if (state.sortKey === key) {
+        state.sortDir = state.sortDir === 'asc' ? 'desc' : 'asc';
+      } else {
+        state.sortKey = key;
+        state.sortDir = DEFAULT_DIR[key] || 'asc';
+      }
+      renderMatrix();
+      writeHash();
+    });
+    window.addEventListener('hashchange', function () {
+      readHash();
+      syncControls();
+      renderAll();
+    });
+  }
+
+  function init() {
+    readHash();
+    applyLang();
+    syncControls();
+    bindEvents();
+    renderAll();
+    writeHash();
+    loadChecks();
+    tick();
+    window.setInterval(tick, 1000);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
+
+</script>
+</body>
+</html>

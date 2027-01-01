@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dukyoung1537-dot.github.io/eclipse-2027-planner/sitemap.xml
